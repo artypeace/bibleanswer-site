@@ -1,7 +1,7 @@
 # Native Moments player previews
 
 All six Moments, each in six languages: anxious, lonely, no_strength,
-afraid_future, cant_cope, before_sleep. Captured on 2026-11-04 from a Debug build
+afraid_future, cant_cope, before_sleep. Captured on 2026-11-15 from a Debug build
 of the app with the current credits, on the iPhone 17 Pro Max simulator (iOS 26.3),
 by tools/store-screenshots/shoot-moments.sh in the app repository.
 

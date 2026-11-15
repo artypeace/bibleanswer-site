@@ -292,7 +292,7 @@
     "device": "iphone",
     "source": "assets/moments/cant-cope/en.webp",
     "output": "assets/previews/moments/cant-cope/en.svg",
-    "sourceSHA256": "3ee981de5065ff2c1af413a55d2417d1dd1007d908879eb0728319a8cef546fe",
+    "sourceSHA256": "ff7edde60768779eaba07a5565b79a879ca4422e0bacf36f35a0d69f60a0ab3d",
     "screenPixels": "unchanged"
   },
   {
@@ -300,7 +300,7 @@
     "device": "iphone",
     "source": "assets/moments/cant-cope/ru.webp",
     "output": "assets/previews/moments/cant-cope/ru.svg",
-    "sourceSHA256": "8fa13216c88aa110ca96c15f95db0131f5c2a40a19291f6191a3bdd3317a52d3",
+    "sourceSHA256": "18ec749a2a2eedc057473b9aa0e1bc692ee32779a41373fadc49bc725b20fa63",
     "screenPixels": "unchanged"
   },
   {
@@ -308,7 +308,7 @@
     "device": "iphone",
     "source": "assets/moments/cant-cope/es.webp",
     "output": "assets/previews/moments/cant-cope/es.svg",
-    "sourceSHA256": "3d25a7fa9f1c2a9b3a9f52169f0a86d35aa3d407827df9a69be6311509026b8f",
+    "sourceSHA256": "7c300c2b63da5f94f17d26875af65ebaa5aeba447db6c9a9a22e17b0fb7e1695",
     "screenPixels": "unchanged"
   },
   {
@@ -316,7 +316,7 @@
     "device": "iphone",
     "source": "assets/moments/cant-cope/pt.webp",
     "output": "assets/previews/moments/cant-cope/pt.svg",
-    "sourceSHA256": "e2a77fade16012c8964a66762f852de1183c8e1edb7860c8ffe2c3bc00b9f4b3",
+    "sourceSHA256": "9ea01f6120a910880cc4d5cc17e940d67cd5633808970f7e3f212ca9e3249a24",
     "screenPixels": "unchanged"
   },
   {
@@ -324,7 +324,7 @@
     "device": "iphone",
     "source": "assets/moments/cant-cope/fr.webp",
     "output": "assets/previews/moments/cant-cope/fr.svg",
-    "sourceSHA256": "4db37c24b17f9fb63baf1eff33531ef8b15d46f537f73313f8c9706e70993360",
+    "sourceSHA256": "8fa6cb51b3167c7d1d079de2846cf26e3bb64f215aba2cbca997626b150aa1d2",
     "screenPixels": "unchanged"
   },
   {
@@ -332,7 +332,7 @@
     "device": "iphone",
     "source": "assets/moments/cant-cope/fil.webp",
     "output": "assets/previews/moments/cant-cope/fil.svg",
-    "sourceSHA256": "f178ebfba23682661792912afb9ef3e1965a17bfd8d6b1c18acb0a91239d3e6c",
+    "sourceSHA256": "80a80762fced11ad49658fb364344c5bdb79d5dd2e093534e7649c3e49125126",
     "screenPixels": "unchanged"
   },
   {
@@ -340,7 +340,7 @@
     "device": "iphone",
     "source": "assets/moments/anxious/en.webp",
     "output": "assets/previews/moments/anxious/en.svg",
-    "sourceSHA256": "9ee5ad1d7123202d4252e895bf8996fa2d3a3ddb8729ec657bfa193f78bec840",
+    "sourceSHA256": "9ab1e917325545b2cd7623d4a0b6ded183c4be7c1d6e43b2b97abf21c016274f",
     "screenPixels": "unchanged"
   },
   {
@@ -348,7 +348,7 @@
     "device": "iphone",
     "source": "assets/moments/anxious/ru.webp",
     "output": "assets/previews/moments/anxious/ru.svg",
-    "sourceSHA256": "df588cf55d242b58d3af783a98d7f811f0b7137f385eae47c8aeddf8b19318d0",
+    "sourceSHA256": "af95b6f6dfd20913f05c8d2c26c66e01ff96bee0e7de890049810504f1bd1852",
     "screenPixels": "unchanged"
   },
   {
@@ -356,7 +356,7 @@
     "device": "iphone",
     "source": "assets/moments/anxious/es.webp",
     "output": "assets/previews/moments/anxious/es.svg",
-    "sourceSHA256": "14348f85d2f192be5a852d0f40c9fbc25c67016d7daaa7a8ac89f22c537f7f4f",
+    "sourceSHA256": "e93e9a4b6533a2ac8ec732caf30e2145ba024390388ad2ad94d0cc3406b4fe1f",
     "screenPixels": "unchanged"
   },
   {
@@ -364,7 +364,7 @@
     "device": "iphone",
     "source": "assets/moments/anxious/pt.webp",
     "output": "assets/previews/moments/anxious/pt.svg",
-    "sourceSHA256": "7c62b0159047f05e3bfc5ad8bc8c5b0d8ef1724f1b709005322159c7eaa114f5",
+    "sourceSHA256": "3bd526ff1a593cdbed5b2e012da694c42b2c86aa6982b9415a1ced7f066ea3ca",
     "screenPixels": "unchanged"
   },
   {
@@ -372,7 +372,7 @@
     "device": "iphone",
     "source": "assets/moments/anxious/fr.webp",
     "output": "assets/previews/moments/anxious/fr.svg",
-    "sourceSHA256": "f7c50f96a1809760db7d48e3005bdc9382614d37852ab0ed975df9604475b86c",
+    "sourceSHA256": "886059080501e9bdce8b2be22c166635f9a35644126083a2bd7c48a8b7649832",
     "screenPixels": "unchanged"
   },
   {
@@ -380,7 +380,7 @@
     "device": "iphone",
     "source": "assets/moments/anxious/fil.webp",
     "output": "assets/previews/moments/anxious/fil.svg",
-    "sourceSHA256": "6e363c67d796b7cde1d39c04870c72521657e2c8baf0f8137d3162ae9011e237",
+    "sourceSHA256": "8b0054f93ed11c21e89c61e8f29615d1dcb99f6e104dcaf79ef65ba093681139",
     "screenPixels": "unchanged"
   },
   {
@@ -388,7 +388,7 @@
     "device": "iphone",
     "source": "assets/moments/lonely/en.webp",
     "output": "assets/previews/moments/lonely/en.svg",
-    "sourceSHA256": "548744ccdc19a0074b26d7423ba37433e6a4d9581656144789dd9b02788cbe62",
+    "sourceSHA256": "2b4bfcf457f8816d9add10c6600518488c6e1286bbcb97af725469a391c96d52",
     "screenPixels": "unchanged"
   },
   {
@@ -396,7 +396,7 @@
     "device": "iphone",
     "source": "assets/moments/lonely/ru.webp",
     "output": "assets/previews/moments/lonely/ru.svg",
-    "sourceSHA256": "4efd7e37b92f20943187084aa6c2d653ace276d5fd6ae63d11f333ab6ed6e9a8",
+    "sourceSHA256": "59f9bacc410536261056c1d3087e283b17659a6ce626e595be6c575de225b767",
     "screenPixels": "unchanged"
   },
   {
@@ -404,7 +404,7 @@
     "device": "iphone",
     "source": "assets/moments/lonely/es.webp",
     "output": "assets/previews/moments/lonely/es.svg",
-    "sourceSHA256": "9a551a360a36335efbf356d34fb11b931221cf51483923ce3ab06478f2264a3f",
+    "sourceSHA256": "9f217cb8677e4a508cd859d140952f24295e1b658be5b92e19c2dcc7ddaecc45",
     "screenPixels": "unchanged"
   },
   {
@@ -412,7 +412,7 @@
     "device": "iphone",
     "source": "assets/moments/lonely/pt.webp",
     "output": "assets/previews/moments/lonely/pt.svg",
-    "sourceSHA256": "34455b9533f060b5f35d393eb8977f7dab6981f355c1d25639028e5112c30b2e",
+    "sourceSHA256": "35d7783d9f80cab885d9ff9b64b5b8c5cac2e34aa9fe8ed586339a8532218842",
     "screenPixels": "unchanged"
   },
   {
@@ -420,7 +420,7 @@
     "device": "iphone",
     "source": "assets/moments/lonely/fr.webp",
     "output": "assets/previews/moments/lonely/fr.svg",
-    "sourceSHA256": "bbc5d48aca6a0f6006df8d3fa2d883313b1d559b7bb5081abc9db40e4df19f1f",
+    "sourceSHA256": "456db01e94da9e0f7129605c7b372ee450431431eaa98fd4b0f7b8a9aeda07de",
     "screenPixels": "unchanged"
   },
   {
@@ -428,7 +428,7 @@
     "device": "iphone",
     "source": "assets/moments/lonely/fil.webp",
     "output": "assets/previews/moments/lonely/fil.svg",
-    "sourceSHA256": "b4168f7f4bf3d0419c3c28f55358b064138a2628b324b2ac91726eb511528d0d",
+    "sourceSHA256": "552fd3c21f99a6671ed177048f38ff1e306e3772e3bc0b99c420432184eabde3",
     "screenPixels": "unchanged"
   },
   {
@@ -436,7 +436,7 @@
     "device": "iphone",
     "source": "assets/moments/no-strength/en.webp",
     "output": "assets/previews/moments/no-strength/en.svg",
-    "sourceSHA256": "dae3789631362a3f575e9783568270ba6d8eb6db6f34aa23236a4f6fda0ce096",
+    "sourceSHA256": "720a845c6505eab91754ca1cc84739a7bee50307690573c404a8a336e3bfa6d3",
     "screenPixels": "unchanged"
   },
   {
@@ -444,7 +444,7 @@
     "device": "iphone",
     "source": "assets/moments/no-strength/ru.webp",
     "output": "assets/previews/moments/no-strength/ru.svg",
-    "sourceSHA256": "dddd0ae897d20956a2328064e9698eca08bb48370278c15dda040fbb011f3e21",
+    "sourceSHA256": "002f962b3f5613906b589009c48adec7ab5caf81e124d62d36af91691caceaa8",
     "screenPixels": "unchanged"
   },
   {
@@ -452,7 +452,7 @@
     "device": "iphone",
     "source": "assets/moments/no-strength/es.webp",
     "output": "assets/previews/moments/no-strength/es.svg",
-    "sourceSHA256": "6f2e1e04c32c1d81a8e7ca5ae674e75138974d35e2db5fae44bd99364902aabb",
+    "sourceSHA256": "b803c876785d9d062d3deedef6a9ec810e8ca67d4426ecfd547a2fae7cf200f0",
     "screenPixels": "unchanged"
   },
   {
@@ -460,7 +460,7 @@
     "device": "iphone",
     "source": "assets/moments/no-strength/pt.webp",
     "output": "assets/previews/moments/no-strength/pt.svg",
-    "sourceSHA256": "9930cd2d0273087b8de5b24ecdc06bd7e8348eccdae22b37ead58a4094e6afc6",
+    "sourceSHA256": "d473287ece94e109ea289a042415092154383efb005ea2128e5b77f5c556617b",
     "screenPixels": "unchanged"
   },
   {
@@ -468,7 +468,7 @@
     "device": "iphone",
     "source": "assets/moments/no-strength/fr.webp",
     "output": "assets/previews/moments/no-strength/fr.svg",
-    "sourceSHA256": "c840f739dd4a11e74b6942f9348e1e628c77e37be9512f352536280223323d5b",
+    "sourceSHA256": "fe06fc8c9048c861ec8842b3cb3540a74024213cfc5d478f336a81d3b425e64a",
     "screenPixels": "unchanged"
   },
   {
@@ -476,7 +476,7 @@
     "device": "iphone",
     "source": "assets/moments/no-strength/fil.webp",
     "output": "assets/previews/moments/no-strength/fil.svg",
-    "sourceSHA256": "85e33f58849850516b49ef496d283e34d48f061f3ea351b445652bbb997b8bda",
+    "sourceSHA256": "574ba7ffd47283422e221433567e1ba0a5ed038cdfe7672e06702316ac93b7b2",
     "screenPixels": "unchanged"
   },
   {
@@ -484,7 +484,7 @@
     "device": "iphone",
     "source": "assets/moments/afraid-future/en.webp",
     "output": "assets/previews/moments/afraid-future/en.svg",
-    "sourceSHA256": "6d313ffd7f683d483d950d7bc480c4bab81f1cfe54c7fae640c952217ba51e7a",
+    "sourceSHA256": "d5b17ea9f7fc09bdc1a0845df1a2a203326a4f280752c03e542f1dff60336751",
     "screenPixels": "unchanged"
   },
   {
@@ -492,7 +492,7 @@
     "device": "iphone",
     "source": "assets/moments/afraid-future/ru.webp",
     "output": "assets/previews/moments/afraid-future/ru.svg",
-    "sourceSHA256": "8b1044d195cc10d27d1f782306c2d23a5eb03d952d69bf82f15337eb517240fa",
+    "sourceSHA256": "b29b9a18c9e2bf079cc71733d70fcbbc735f338700f7ffdc169d3b21484994cc",
     "screenPixels": "unchanged"
   },
   {
@@ -500,7 +500,7 @@
     "device": "iphone",
     "source": "assets/moments/afraid-future/es.webp",
     "output": "assets/previews/moments/afraid-future/es.svg",
-    "sourceSHA256": "f7739b24ce383d0172f9fc5126ba34a1adcaf464bfc2f6cb819ce096ba86163e",
+    "sourceSHA256": "54ddf39655d1605d28e73a3d6b3e1ec5da897e3a8dcfb04c44c8ab0133345e89",
     "screenPixels": "unchanged"
   },
   {
@@ -508,7 +508,7 @@
     "device": "iphone",
     "source": "assets/moments/afraid-future/pt.webp",
     "output": "assets/previews/moments/afraid-future/pt.svg",
-    "sourceSHA256": "0ab2f0a2a8f4573ecc08aee1b806f4b9d2ccb677f5727cbb1be280ac79b8f391",
+    "sourceSHA256": "9a822c6f056385a22c7a271b88eef9a6afa6a869e530a38ddcce606f6cab62e2",
     "screenPixels": "unchanged"
   },
   {
@@ -516,7 +516,7 @@
     "device": "iphone",
     "source": "assets/moments/afraid-future/fr.webp",
     "output": "assets/previews/moments/afraid-future/fr.svg",
-    "sourceSHA256": "56c97e7ca91446d6a57f53d6260dbb17ae579cef17aea1a4e00723fb5b165c92",
+    "sourceSHA256": "e8f2a8d23d867ae753411a144a4251732a3ea8f520bae4446df6a18e5274ebbc",
     "screenPixels": "unchanged"
   },
   {
@@ -524,7 +524,7 @@
     "device": "iphone",
     "source": "assets/moments/afraid-future/fil.webp",
     "output": "assets/previews/moments/afraid-future/fil.svg",
-    "sourceSHA256": "210a7821bbba6515c2815c6c0af6aaa9b7eb3ea39c0d7a8ef66de3d96ea151f3",
+    "sourceSHA256": "cc1c1c77f5b713e0505b0eb4f53f579d1074dff226fb8b71b74a71993758a228",
     "screenPixels": "unchanged"
   },
   {
@@ -532,7 +532,7 @@
     "device": "iphone",
     "source": "assets/moments/before-sleep/en.webp",
     "output": "assets/previews/moments/before-sleep/en.svg",
-    "sourceSHA256": "8538238af1acb05b87a39f71c79143c2f2620d0f9e2aa6f186e2c1cf6c39b08f",
+    "sourceSHA256": "3bac5a241a50d9f10cf305e9830a21b2c16a479881fedfbfa49ecc50bdf2c2b3",
     "screenPixels": "unchanged"
   },
   {
@@ -540,7 +540,7 @@
     "device": "iphone",
     "source": "assets/moments/before-sleep/ru.webp",
     "output": "assets/previews/moments/before-sleep/ru.svg",
-    "sourceSHA256": "1ed7140ac7ae157a2401e00b4a055df9ea1116a8a7dc2955c416e6f4c786b56e",
+    "sourceSHA256": "0497bcbb51b745b8e6c9b3255a80757037c47206faf1e2b75cbd59a16769e820",
     "screenPixels": "unchanged"
   },
   {
@@ -548,7 +548,7 @@
     "device": "iphone",
     "source": "assets/moments/before-sleep/es.webp",
     "output": "assets/previews/moments/before-sleep/es.svg",
-    "sourceSHA256": "7775076ab7f71b50201251662782a1190304fe2fb1fbe68f7716f13d1a76a781",
+    "sourceSHA256": "2a48b6d3340b08d28fba9ebd4e4c40314d668d5e80c481dabbaa5bc7573c85af",
     "screenPixels": "unchanged"
   },
   {
@@ -556,7 +556,7 @@
     "device": "iphone",
     "source": "assets/moments/before-sleep/pt.webp",
     "output": "assets/previews/moments/before-sleep/pt.svg",
-    "sourceSHA256": "1591d298116b93cae63c08fb59d58ac4a5c2bfadfdf6589643b6a6480a8dd2bf",
+    "sourceSHA256": "d8d4c3d7ba768dd61b5b722c6c827de033c4d7f136171cc2ec0328b427b6ed50",
     "screenPixels": "unchanged"
   },
   {
@@ -564,7 +564,7 @@
     "device": "iphone",
     "source": "assets/moments/before-sleep/fr.webp",
     "output": "assets/previews/moments/before-sleep/fr.svg",
-    "sourceSHA256": "75335c78ad2a23423ca75d395fe8e3415227a0d45e1346ed9f70bf98cab19507",
+    "sourceSHA256": "92ef8255f2a458ab106cc4e042baed5612597d69009f96e959fc4ae9ad119482",
     "screenPixels": "unchanged"
   },
   {
@@ -572,7 +572,7 @@
     "device": "iphone",
     "source": "assets/moments/before-sleep/fil.webp",
     "output": "assets/previews/moments/before-sleep/fil.svg",
-    "sourceSHA256": "199feae3223d4f1dbcc4ff43296d67dca3c851891bccc5123cb18b6bb619aa01",
+    "sourceSHA256": "035d875ed7740522820e870ed0d3d9a25a3c26c0aa3b6fe20afa11172d75d29a",
     "screenPixels": "unchanged"
   }
 ]
