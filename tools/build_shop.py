@@ -38,8 +38,9 @@ def img(name,alt,*,lazy=True,cls=''):
     return f'<img class="{cls}" src="{image(name)}" srcset="{candidates(name)}" sizes="{sizes}" alt="{E(alt)}" width="{dims[0]}" height="{dims[1]}" decoding="async" '+('loading="lazy"' if lazy else 'fetchpriority="high"')+'>'
 def page(root,cfg,lang,head_common,og_head):
     c=COPY[lang];site=cfg['siteUrl'].rstrip('/');url=site+'/'+path(lang);title=f'Love Above All — First Drop | Bible Answer';photo=site+full(PHOTOS[0])
+    sold=bool(cfg.get('shopSoldOut'))
     alts=''.join(f'<link rel="alternate" hreflang="{CODES[l]}" href="{site}/{path(l)}">\n' for l in LANGS)+f'<link rel="alternate" hreflang="x-default" href="{site}/{path("en")}">\n'
-    data={'@context':'https://schema.org','@graph':[{'@type':'Product','@id':site+'/shop/#love-above-all','name':'Bible Answer Love Above All T-Shirt — First Drop','description':c['description'],'brand':{'@type':'Brand','name':'Bible Answer'},'image':[site+full(p) for p in PHOTOS],'sku':'BA-LAA-FIRST-DROP','material':'Cotton, 280 g/m²','color':c['colour'],'size':['M','L','XL'],'url':url,'offers':{'@type':'Offer','price':'33.00','priceCurrency':'USD','url':url}}, {'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Bible Answer','item':site+home(lang)},{'@type':'ListItem','position':2,'name':c['shop'],'item':url}]}]}
+    data={'@context':'https://schema.org','@graph':[{'@type':'Product','@id':site+'/shop/#love-above-all','name':'Bible Answer Love Above All T-Shirt — First Drop','description':c['description'],'brand':{'@type':'Brand','name':'Bible Answer'},'image':[site+full(p) for p in PHOTOS],'sku':'BA-LAA-FIRST-DROP','material':'Cotton, 280 g/m²','color':c['colour'],'size':['M','L','XL'],'url':url,'offers':{'@type':'Offer','price':'33.00','priceCurrency':'USD','url':url,**({'availability':'https://schema.org/SoldOut'} if sold else {})}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Bible Answer','item':site+home(lang)},{'@type':'ListItem','position':2,'name':c['shop'],'item':url}]}]}
     ld=json.dumps(data,ensure_ascii=False).replace('</','<\\/')
     extra=alts+f'<script type="application/ld+json">{ld}</script>\n'
     head=head_common(None,title,c['description'],url,photo,'index,follow,max-image-preview:large','/',extra)+og_head(title,c['description'],url,photo,{'en':'en_US','ru':'ru_RU','es':'es_ES','pt':'pt_BR','fr':'fr_FR','fil':'fil_PH'}[lang])
@@ -54,7 +55,12 @@ def page(root,cfg,lang,head_common,og_head):
     assets=json.dumps([{'full':full(p),'alt':alt(c,p)} for p in PHOTOS+EDITORIAL_PHOTOS],ensure_ascii=False)
     specs=''.join(f'<li>{E(x)}</li>' for x in (c['material'],c['silhouette'],c['craft'],c['colour']))
     faq=''.join(f'<details class="fold"><summary>{E(q)}<span class="fold-mark" aria-hidden="true"></span></summary><p>{E(a)}</p></details>' for q,a in c['questions'])
-    sizes=''.join(f'<label><input type="radio" name="size" value="{sz}"><span>{sz}</span></label>' for sz in ('M','L','XL'))
+    sizes=''.join(f'<label><input type="radio" name="size" value="{sz}"'+(' disabled' if sold else '')+f'><span>{sz}</span></label>' for sz in ('M','L','XL'))
+    # Sold out: the same page, with the way to order taken away rather than left to lead nowhere.
+    size_help='' if sold else f'<a href="{instagram}" target="_blank" rel="noopener noreferrer">{E(c["sizeHelp"])}</a>'
+    order=(f'<p class="buy-soldout">{E(c["soldOut"])}</p>' if sold else
+           f'<a class="buy-cta" href="{instagram}" target="_blank" rel="noopener noreferrer" data-template="{E(c["chosen"])}"><span data-cta>{E(c["cta"])}</span><span aria-hidden="true">↗</span></a>\n   <p class="buy-note">{E(c["order"])}</p>')
+    mobile='' if sold else f'<aside class="mobile-buy" hidden aria-label="{E(c["shop"])}"><span class="mobile-buy-price">$33</span><a href="#size-options" data-mobile-cta data-order="{instagram}" data-order-label="{E(c["cta"])}">{E(c["size"])}</a></aside>\n'
     return f'''<!doctype html>
 <html lang="{CODES[lang]}"><head>{head}
 <link rel="stylesheet" href="/site.css">
@@ -62,7 +68,7 @@ def page(root,cfg,lang,head_common,og_head):
 <script defer src="/shop.js?v={version(root,'shop.js')}"></script>
 </head><body class="shop-site">
 <a class="skip" href="#main">{E(c['skip'])}</a>
-<p class="shop-topline">{E(c['shipping'])}</p>
+<p class="shop-topline">{E(c['soldOut'] if sold else c['shipping'])}</p>
 <header class="shop-header">
  <nav class="shop-nav" aria-label="Bible Answer"><a href="{home(lang)}">{E(c['app'])}</a><a href="/{path(lang)}" aria-current="page">{E(c['shop'])}</a></nav>
  <a class="shop-wordmark" href="{home(lang)}">Bible Answer</a>
@@ -79,13 +85,12 @@ def page(root,cfg,lang,head_common,og_head):
    <h1 id="product-title">Love Above All</h1>
    <p class="buy-line">{E(c['type'])}</p>
    <p class="buy-price">$33 <span>USD</span></p>
-   <p class="buy-ship">{E(c['shipping'])}</p>
+   <p class="buy-ship">{E(c['soldOutText'] if sold else c['shipping'])}</p>
    <div class="buy-size">
-    <div class="buy-size-head"><span>{E(c['sizeLabel'])}</span><a href="{instagram}" target="_blank" rel="noopener noreferrer">{E(c['sizeHelp'])}</a></div>
+    <div class="buy-size-head"><span>{E(c['sizeLabel'])}</span>{size_help}</div>
     <fieldset id="size-options"><legend class="sr">{E(c['size'])}</legend><div class="sizes">{sizes}</div></fieldset>
    </div>
-   <a class="buy-cta" href="{instagram}" target="_blank" rel="noopener noreferrer" data-template="{E(c['chosen'])}"><span data-cta>{E(c['cta'])}</span><span aria-hidden="true">↗</span></a>
-   <p class="buy-note">{E(c['order'])}</p>
+   {order}
    <div class="folds">
     <details class="fold" open><summary>{E(c['detailsTitle'])}<span class="fold-mark" aria-hidden="true"></span></summary><p>{E(c['storyText'])}</p><ul class="specs">{specs}</ul></details>
     {faq}
@@ -98,8 +103,7 @@ def page(root,cfg,lang,head_common,og_head):
  </details>
 </main>
 <footer class="shop-footer">{branding.footer_brand(lang,home(lang))}<nav><a href="{home(lang)}">{E(c['backTo'])}</a><a href="/privacy#{lang}">{E(c['privacy'])}</a><a href="{instagram}" target="_blank" rel="noopener noreferrer">Instagram</a></nav><p class="shop-footer-note">{E(c['footerNote'])}</p></footer>
-<aside class="mobile-buy" hidden aria-label="{E(c['shop'])}"><span class="mobile-buy-price">$33</span><a href="#size-options" data-mobile-cta data-order="{instagram}" data-order-label="{E(c['cta'])}">{E(c['size'])}</a></aside>
-<dialog class="photo-dialog" aria-label="{E(c['gallery'])}"><button type="button" class="photo-close" aria-label="{E(c['close'])}"></button><img src="{full(PHOTOS[0])}" alt=""></dialog>
+{mobile}<dialog class="photo-dialog" aria-label="{E(c['gallery'])}"><button type="button" class="photo-close" aria-label="{E(c['close'])}"></button><img src="{full(PHOTOS[0])}" alt=""></dialog>
 </body></html>'''
 def write(root,cfg,head_common,og_head):
     for lang in LANGS:
