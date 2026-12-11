@@ -1,8 +1,8 @@
 {
   "en": {
-    "title": "Bible Answer in Claude, Grok and Codex",
+    "title": "Bible Answer in ChatGPT, Claude, Grok and Codex",
     "link": "Connect Bible Answer",
-    "lead": "Find Bible reading guides, exact Scripture quotations, and links to their sources directly in Claude, Grok, or Codex.",
+    "lead": "Find Bible reading guides, exact Scripture quotations, and links to their sources directly in ChatGPT, Claude, Grok, or Codex.",
     "address": "Connector address",
     "about": "Copy this address to connect Bible Answer. It reads published guides in six languages and does not require a Bible Answer account.",
     "claude": "Open Customize → Connectors → Add custom connector. Enter Bible Answer as the name and paste the address above. Choose No sign in if prompted. Enable Bible Answer in the chat’s Connectors menu.",
@@ -14,12 +14,14 @@
     "prompt": "Use Bible Answer to find a reading guide for Psalm 23. Tell me which Bible translation it quotes and link to the original guide.",
     "read": "Read the guides on the website",
     "privacy": "The connector receives a topic and a language. Your chat service handles the rest of the conversation under its own privacy policy.",
-    "privacyLink": "Connector privacy policy"
+    "privacyLink": "Connector privacy policy",
+    "chatgpt": "Bible Answer is in the ChatGPT app directory. Open its page, add it, then mention Bible Answer in any chat. No setup address and no account needed.",
+    "openChatGPT": "Open Bible Answer in ChatGPT"
   },
   "ru": {
-    "title": "Bible Answer в Claude, Grok и Codex",
+    "title": "Bible Answer в ChatGPT, Claude, Grok и Codex",
     "link": "Подключить Bible Answer",
-    "lead": "Находите разборы библейских отрывков, точные цитаты и ссылки на источники прямо в Claude, Grok или Codex.",
+    "lead": "Находите разборы библейских отрывков, точные цитаты и ссылки на источники прямо в ChatGPT, Claude, Grok или Codex.",
     "address": "Адрес коннектора",
     "about": "Скопируйте этот адрес для подключения. Коннектор открывает опубликованные разборы на шести языках. Аккаунт Bible Answer не нужен.",
     "claude": "Откройте Customize → Connectors → Add custom connector. Укажите название Bible Answer и вставьте адрес выше. Если появится выбор способа входа, выберите No sign in. Включите Bible Answer в меню Connectors в чате.",
@@ -31,12 +33,14 @@
     "prompt": "Найди через Bible Answer разбор Псалма 22 на русском. Назови перевод Библии и дай ссылку на разбор.",
     "read": "Читать разборы на сайте",
     "privacy": "Коннектор получает только тему и язык. Остальную переписку обрабатывает сервис чата по своей политике конфиденциальности.",
-    "privacyLink": "Политика конфиденциальности коннектора"
+    "privacyLink": "Политика конфиденциальности коннектора",
+    "chatgpt": "Bible Answer есть в каталоге приложений ChatGPT. Откройте его страницу, добавьте приложение и упомяните Bible Answer в любом чате. Адрес вводить не нужно, аккаунт тоже.",
+    "openChatGPT": "Открыть Bible Answer в ChatGPT"
   },
   "es": {
-    "title": "Bible Answer en Claude, Grok y Codex",
+    "title": "Bible Answer en ChatGPT, Claude, Grok y Codex",
     "link": "Conectar Bible Answer",
-    "lead": "Encuentra guías de lectura bíblica, citas textuales y enlaces a sus fuentes directamente en Claude, Grok o Codex.",
+    "lead": "Encuentra guías de lectura bíblica, citas exactas de la Escritura y enlaces a sus fuentes directamente en ChatGPT, Claude, Grok o Codex.",
     "address": "Dirección del conector",
     "about": "Copia esta dirección para conectar Bible Answer. El conector consulta guías publicadas en seis idiomas y no requiere una cuenta de Bible Answer.",
     "claude": "Abre Customize → Connectors → Add custom connector. Escribe Bible Answer como nombre y pega la dirección. Si te pregunta cómo iniciar sesión, elige No sign in. Activa Bible Answer en el menú Connectors del chat.",
@@ -48,12 +52,14 @@
     "prompt": "Usa Bible Answer para encontrar una guía del Salmo 23 en español. Indica qué traducción bíblica cita y enlaza a la guía original.",
     "read": "Leer las guías en el sitio web",
     "privacy": "El conector recibe un tema y un idioma. Tu servicio de chat gestiona el resto de la conversación según su propia política de privacidad.",
-    "privacyLink": "Política de privacidad del conector"
+    "privacyLink": "Política de privacidad del conector",
+    "chatgpt": "Bible Answer está en el directorio de apps de ChatGPT. Abre su página, añádela y menciona Bible Answer en cualquier chat. No necesitas dirección ni cuenta.",
+    "openChatGPT": "Abrir Bible Answer en ChatGPT"
   },
   "pt": {
-    "title": "Bible Answer no Claude, Grok e Codex",
+    "title": "Bible Answer no ChatGPT, Claude, Grok e Codex",
     "link": "Conectar o Bible Answer",
-    "lead": "Encontre guias de leitura da Bíblia, citações exatas e links para as fontes diretamente no Claude, no Grok ou no Codex.",
+    "lead": "Encontre guias de leitura bíblica, citações exatas das Escrituras e links para as fontes direto no ChatGPT, Claude, Grok ou Codex.",
     "address": "Endereço do conector",
     "about": "Copie este endereço para conectar o Bible Answer. O conector consulta guias publicados em seis idiomas e não exige uma conta do Bible Answer.",
     "claude": "Abra Customize → Connectors → Add custom connector. Digite Bible Answer como nome e cole o endereço. Se for solicitado a escolher uma forma de login, selecione No sign in. Ative o Bible Answer no menu Connectors da conversa.",
@@ -65,12 +71,14 @@
     "prompt": "Use o Bible Answer para encontrar um guia do Salmo 23 em português do Brasil. Diga qual tradução bíblica ele cita e inclua o link para o guia original.",
     "read": "Ler os guias no site",
     "privacy": "O conector recebe um tema e um idioma. O serviço de chat processa o restante da conversa de acordo com a própria política de privacidade.",
-    "privacyLink": "Política de privacidade do conector"
+    "privacyLink": "Política de privacidade do conector",
+    "chatgpt": "O Bible Answer está no diretório de apps do ChatGPT. Abra a página dele, adicione e mencione o Bible Answer em qualquer conversa. Você não precisa de endereço nem de conta.",
+    "openChatGPT": "Abrir o Bible Answer no ChatGPT"
   },
   "fr": {
-    "title": "Bible Answer dans Claude, Grok et Codex",
+    "title": "Bible Answer dans ChatGPT, Claude, Grok et Codex",
     "link": "Connecter Bible Answer",
-    "lead": "Trouvez des guides de lecture biblique, des citations mot pour mot et des liens vers leurs sources dans Claude, Grok ou Codex.",
+    "lead": "Trouve des guides de lecture biblique, des citations exactes de l’Écriture et les liens vers leurs sources directement dans ChatGPT, Claude, Grok ou Codex.",
     "address": "Adresse du connecteur",
     "about": "Copiez cette adresse pour connecter Bible Answer. Le connecteur consulte des guides publiés en six langues. Aucun compte Bible Answer n’est nécessaire.",
     "claude": "Ouvrez Customize → Connectors → Add custom connector. Saisissez Bible Answer comme nom et collez l’adresse. Si Claude demande un mode de connexion, choisissez No sign in. Activez Bible Answer dans le menu Connectors de la conversation.",
@@ -82,12 +90,14 @@
     "prompt": "Utilise Bible Answer pour trouver un guide sur le Psaume 23 en français. Indique la traduction biblique citée et donne le lien vers le guide original.",
     "read": "Lire les guides sur le site",
     "privacy": "Le connecteur reçoit un sujet et une langue. Votre service de conversation traite le reste des échanges selon sa propre politique de confidentialité.",
-    "privacyLink": "Politique de confidentialité du connecteur"
+    "privacyLink": "Politique de confidentialité du connecteur",
+    "chatgpt": "Bible Answer est dans l’annuaire des apps de ChatGPT. Ouvre sa page, ajoute-la, puis mentionne Bible Answer dans n’importe quelle conversation. Pas d’adresse à saisir, pas de compte.",
+    "openChatGPT": "Ouvrir Bible Answer dans ChatGPT"
   },
   "fil": {
-    "title": "Bible Answer sa Claude, Grok at Codex",
+    "title": "Bible Answer sa ChatGPT, Claude, Grok at Codex",
     "link": "Ikonekta ang Bible Answer",
-    "lead": "Maghanap ng mga gabay sa pagbasa ng Bibliya, eksaktong sipi, at link sa pinagmulan sa Claude, Grok, o Codex.",
+    "lead": "Maghanap ng mga gabay sa pagbasa ng Bibliya, eksaktong sipi ng Kasulatan, at link sa pinagmulan nito mismo sa ChatGPT, Claude, Grok, o Codex.",
     "address": "Address ng connector",
     "about": "Kopyahin ang address na ito para ikonekta ang Bible Answer. Nagbabasa ito ng mga nailathalang gabay sa anim na wika. Hindi kailangan ng Bible Answer account.",
     "claude": "Buksan ang Customize → Connectors → Add custom connector. Ilagay ang Bible Answer bilang pangalan at i-paste ang address. Kung hihingi ng paraan ng pag-sign in, piliin ang No sign in. I-on ang Bible Answer sa menu ng Connectors sa chat.",
@@ -99,6 +109,8 @@
     "prompt": "Gamitin ang Bible Answer para maghanap ng gabay sa Awit 23 sa Filipino. Sabihin kung anong salin ng Bibliya ang sinipi at ibigay ang link sa orihinal na gabay.",
     "read": "Basahin ang mga gabay sa website",
     "privacy": "Paksa at wika ang natatanggap ng connector. Pinoproseso ng serbisyo ng chat ang ibang bahagi ng usapan ayon sa sarili nitong patakaran sa privacy.",
-    "privacyLink": "Patakaran sa privacy ng connector"
+    "privacyLink": "Patakaran sa privacy ng connector",
+    "chatgpt": "Nasa direktoryo ng apps ng ChatGPT na ang Bible Answer. Buksan ang page nito, idagdag ito, at banggitin ang Bible Answer sa kahit anong chat. Hindi mo kailangan ng address o account.",
+    "openChatGPT": "Buksan ang Bible Answer sa ChatGPT"
   }
 }

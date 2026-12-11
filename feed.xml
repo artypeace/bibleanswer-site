@@ -5,7 +5,7 @@
     <link>https://bibleanswer.app/</link>
     <description>Reading guides and news from Bible Answer.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 09 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0000</lastBuildDate>
     <atom:link href="https://bibleanswer.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Where to start reading the Bible</title>
@@ -132,6 +132,13 @@
       <guid isPermaLink="true">https://bibleanswer.app/articles/matthew-11-28-30-meaning/</guid>
       <pubDate>Mon, 09 Nov 2026 09:00:00 +0000</pubDate>
       <description>Read Matthew 11:28–30 in context and see what Jesus means by his yoke and the rest he offers to people who carry heavy burdens.</description>
+    </item>
+    <item>
+      <title>Bible Answer is in the ChatGPT app directory</title>
+      <link>https://bibleanswer.app/press/#chatgpt-directory</link>
+      <guid isPermaLink="false">bibleanswer.app:chatgpt-directory</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Bible Answer’s reading guides can now be added in ChatGPT: complete Scripture quotations as published, the Bible translation, and a link to each guide, in six languages. No account is needed.</description>
     </item>
     <item>
       <title>Bible Answer is on the App Store</title>
