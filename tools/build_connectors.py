@@ -8,6 +8,7 @@ from build_articles import LANGS, LANG_CODE, UI, app_card, footer, hub, navigati
 
 ENDPOINT = 'https://mcp.bibleanswer.app/mcp'
 CHATGPT = 'https://chatgpt.com/plugins/plugin_asdk_app_6aeff9fbfa508191afd21674109f9163'
+CLAUDE = 'https://claude.ai/directory/connectors/bible-answer'
 COPY = json.loads(Path(__file__).with_name('connector-copy.json').read_text('utf-8'))
 E = lambda text: html.escape(text, quote=True)
 
@@ -39,7 +40,7 @@ def page(cfg, lang, head_common, og_head):
       <section id="chatgpt"><h2>ChatGPT</h2><p>{E(c['chatgpt'])}</p><p><a href="{CHATGPT}">{E(c['openChatGPT'])}</a></p></section>
       <section id="address" aria-labelledby="connector-address"><h2 id="connector-address">{E(c['address'])}</h2>
         <p class="connector-code"><code>{ENDPOINT}</code></p><p>{E(c['about'])}</p></section>
-      <section id="claude"><h2>Claude</h2><p>{E(c['claude'])}</p><p><a href="https://claude.ai/">{E(c['openClaude'])}</a></p></section>
+      <section id="claude"><h2>Claude</h2><p>{E(c['claude'])}</p><p><a href="{CLAUDE}">{E(c['openClaude'])}</a></p></section>
       <section id="grok"><h2>Grok</h2><p>{E(c['grok'])}</p><p><a href="https://grok.com/connectors">{E(c['openGrok'])}</a></p></section>
       <section id="codex"><h2>Codex</h2><p>{E(c['codex'])}</p>
         <p class="connector-code"><code>codex mcp add bible-answer --url {ENDPOINT}</code></p></section>

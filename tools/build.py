@@ -384,6 +384,7 @@ def home(lang):
         'applicationCategory': 'ReferenceApplication', 'operatingSystem': 'iOS, iPadOS, watchOS' + (', macOS' if CFG.get('macAvailable') else ''), 'url': canonical, 'image': og,
         'inLanguage': [SITE[l]['hreflang'] for l in LANGS], 'downloadUrl': CFG['appStoreUrl'],
         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+        'alternateName': STORE_NAMES[lang],
     }
     if app_profiles:
         ld_app['sameAs'] = app_profiles
@@ -867,6 +868,9 @@ def sitemap(lastmod):
 
 # ------------------------------------------------------------------ what the press page, llms.txt and the feed say (one source)
 
+# The app's title on the App Store in each storefront (Filipino has no store localization and shows the English one).
+STORE_NAMES = {'en': 'Bible Answer: Study & Verses', 'pt': 'Bible Answer: Estudo bíblico', 'es': 'Bible Answer: Estudio bíblico',
+               'ru': 'Bible Answer: Изучение Библии', 'fr': 'Bible Answer: Étude biblique', 'fil': 'Bible Answer: Study & Verses'}
 LANG_EN = {'en': 'English', 'pt': 'Portuguese (Brazil)', 'es': 'Spanish', 'ru': 'Russian', 'fr': 'French', 'fil': 'Filipino'}
 BIBLE_EN = {'en': 'Berean Standard Bible', 'pt': 'Bíblia Livre (CC BY 4.0)', 'es': 'Reina-Valera 1909', 'ru': 'Synodal Translation (Синодальный перевод)',
             'fr': 'Louis Segond 1910', 'fil': 'ULB, unfoldingWord (CC BY-SA 4.0)'}
@@ -1082,6 +1086,7 @@ def llms_facts():
         f'Platforms: iPhone, iPad, Apple Watch and Mac. Requires {CFG.get("requirements", "")}.',
         'Languages: ' + ', '.join(LANG_EN[l] for l in LANGS) + '.',
         'Availability: ' + ('on the App Store.' if live() else 'launching soon on the App Store (the App Store page opens at release).'),
+        f'App Store title: "{STORE_NAMES["en"]}". The official website is bibleanswer.app. Sites and apps with similar names, such as bibleanswer.org and Bible Answers AI (bibleanswers.ai), are unrelated.',
     ]
 
 
@@ -1095,8 +1100,9 @@ def llms_txt():
     out += ['', '## Reading guides', '']
     out += [f'- [{LANG_EN[l]}]({site}/{build_articles.hub(l)})' for l in LANGS]
     out += ['', '## Connect Bible Answer', '',
-            f'- [Setup for Claude, Grok, and Codex]({site}/{build_connectors.path("en")}): connect the published reading guides in chat.',
-            f'- [Connector documentation](https://mcp.bibleanswer.app/docs): supported topics, languages, and source links.']
+            f'- [Setup for Claude, ChatGPT, Grok, and Codex]({site}/{build_connectors.path("en")}): quote any Bible verse word for word, search the whole Bible, get the verse of the day, and read the published guides in chat.',
+            '- [Bible Answer in the Claude connector directory](https://claude.ai/directory/connectors/bible-answer): add it to Claude with one click.',
+            f'- [Connector documentation](https://mcp.bibleanswer.app/docs): tools, languages, editions, and source links.']
     out += ['', '## About and policies', '',
             f'- [Press kit]({site}/press/): descriptions to copy, facts, the app icon, contact.',
             f'- [Privacy Policy]({site}/privacy#en): what leaves the device and what does not.',

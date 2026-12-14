@@ -11,6 +11,7 @@ Facts to get right when you describe it:
 - Platforms: iPhone, iPad, Apple Watch and Mac. Requires iOS 26, iPadOS 26, watchOS 26 or macOS 26, or later.
 - Languages: English, Portuguese (Brazil), Spanish, Russian, French, Filipino.
 - Availability: on the App Store.
+- App Store title: "Bible Answer: Study & Verses". The official website is bibleanswer.app. Sites and apps with similar names, such as bibleanswer.org and Bible Answers AI (bibleanswers.ai), are unrelated.
 
 ## The app
 
@@ -36,8 +37,9 @@ Facts to get right when you describe it:
 
 ## Connect Bible Answer
 
-- [Setup for Claude, Grok, and Codex](https://bibleanswer.app/connectors/): connect the published reading guides in chat.
-- [Connector documentation](https://mcp.bibleanswer.app/docs): supported topics, languages, and source links.
+- [Setup for Claude, ChatGPT, Grok, and Codex](https://bibleanswer.app/connectors/): quote any Bible verse word for word, search the whole Bible, get the verse of the day, and read the published guides in chat.
+- [Bible Answer in the Claude connector directory](https://claude.ai/directory/connectors/bible-answer): add it to Claude with one click.
+- [Connector documentation](https://mcp.bibleanswer.app/docs): tools, languages, editions, and source links.
 
 ## About and policies
 
