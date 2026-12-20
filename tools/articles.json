@@ -10116,12 +10116,12 @@
         "blocks": [
           {
             "type": "passage",
-            "source": "pt-LUK-2-6-7.json",
+            "source": "pt-LUK-2-7.json",
             "expanded": false
           },
           {
             "type": "paragraph",
-            "text": "José e Maria viajaram de Nazaré até Belém, a cidade de Davi, por causa do recenseamento ordenado por César Augusto (Lucas 2:1–5). Lucas não se demora nas dificuldades. Ele só conta que o menino nasceu onde não havia lugar e foi deitado numa manjedoura, o cocho dos animais."
+            "text": "José e Maria viajaram de Nazaré até Belém, a cidade de Davi, por causa do recenseamento ordenado por César Augusto (Lucas 2:1–6). Lucas não se demora nas dificuldades. Ele só conta que o menino nasceu onde não havia lugar e foi deitado numa manjedoura, o cocho dos animais."
           }
         ]
       },
@@ -10131,7 +10131,7 @@
         "blocks": [
           {
             "type": "passage",
-            "source": "pt-LUK-2-8-12.json",
+            "source": "pt-LUK-2-8-14.json",
             "expanded": true
           },
           {
@@ -10140,7 +10140,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Logo depois, uma multidão de anjos louva a Deus e anuncia paz na terra (Lucas 2:13–14). No Evangelho de Lucas, o nascimento de Jesus é o começo dessa paz entre Deus e as pessoas."
+            "text": "O canto dos anjos une duas coisas: a glória a Deus nas alturas e a paz na terra. No Evangelho de Lucas, o nascimento de Jesus é o começo dessa paz entre Deus e as pessoas."
           }
         ]
       },
@@ -10154,13 +10154,8 @@
             "expanded": false
           },
           {
-            "type": "passage",
-            "source": "pt-LUK-2-19.json",
-            "expanded": false
-          },
-          {
             "type": "paragraph",
-            "text": "Os pastores foram ver com os próprios olhos. Maria guardava tudo no coração. Você pode fazer as duas coisas. Leia Lucas 2:1–20 em voz alta, talvez com a família, e pare numa frase que tocar você. Depois, como Maria, leve essa frase com você durante a semana e volte a ela em oração."
+            "text": "Os pastores foram ver com os próprios olhos. Depois, Lucas conta que Maria guardava todas essas palavras no coração (Lucas 2:19). Você pode fazer as duas coisas. Leia Lucas 2:1–20 em voz alta, talvez com a família, e pare numa frase que tocar você. Depois, como Maria, leve essa frase com você durante a semana e volte a ela em oração."
           }
         ]
       }
@@ -10189,7 +10184,7 @@
         "blocks": [
           {
             "type": "passage",
-            "source": "pt-PSA-91-1.json",
+            "source": "pt-PSA-91-1-2.json",
             "expanded": false
           },
           {
@@ -10204,12 +10199,17 @@
         "blocks": [
           {
             "type": "passage",
-            "source": "pt-PSA-91-9-13.json",
+            "source": "pt-PSA-91-11-12.json",
             "expanded": true
           },
           {
             "type": "paragraph",
-            "text": "Quando o diabo tentou Jesus no deserto, citou os versículos 11 e 12 e propôs que ele se jogasse do templo. Jesus respondeu com outra palavra da Escritura: «Não tentarás o Senhor, teu Deus» (Mateus 4:7)."
+            "text": "Quando o diabo tentou Jesus no deserto, citou esses versículos e propôs que ele se jogasse do templo. Jesus respondeu com outra palavra da Escritura:"
+          },
+          {
+            "type": "passage",
+            "source": "pt-MAT-4-7.json",
+            "expanded": false
           },
           {
             "type": "paragraph",
@@ -10217,7 +10217,7 @@
           },
           {
             "type": "passage",
-            "source": "pt-PSA-91-15.json",
+            "source": "pt-PSA-91-14-15.json",
             "expanded": false
           }
         ]
@@ -10228,7 +10228,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Leia devagar o primeiro versículo e diga a Deus, com suas palavras, que ele é o seu refúgio. Se hoje à noite você está com medo, conte a Deus o que teme e leia de novo o versículo 15. Muitas pessoas oram este salmo antes de dormir, antes de uma viagem ou ao lado de alguém doente."
+            "text": "Leia devagar os dois primeiros versículos e faça suas as palavras do versículo 2: «Tu és meu refúgio e minha fortaleza». Se hoje à noite você está com medo, conte a Deus o que teme e leia de novo o versículo 15. Muitas pessoas oram este salmo antes de dormir, antes de uma viagem ou ao lado de alguém doente."
           }
         ]
       }
@@ -10281,7 +10281,7 @@
           },
           {
             "type": "paragraph",
-            "text": "Depois a oração desce à vida diária. O pão de cada dia é o que precisamos para hoje. O perdão é pedido e oferecido na mesma frase. O último pedido é não cair em tentação e ser livre do mal. A oração termina com um louvor: «Porque teu é o Reino, o poder, e a glória, para sempre». Os manuscritos mais antigos de Mateus não trazem essa frase, mas muitas igrejas a dizem na oração."
+            "text": "Depois a oração desce à vida diária. O pão de cada dia é o que precisamos para hoje. O perdão é pedido e oferecido na mesma frase. O último pedido é não cair em tentação e ser livre do mal. A oração termina com um louvor: «porque teu é o Reino, o poder, e a glória, para sempre». Os manuscritos mais antigos de Mateus não trazem essa frase, mas muitas igrejas a dizem na oração."
           }
         ]
       },
