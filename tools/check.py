@@ -226,7 +226,8 @@ for a in ARTICLES:
         bad(name, 'article canonical differs from its public address')
     pair = [b for b in ARTICLES if b['key'] == a['key']]
     want = {build_articles.LANG_CODE[b['lang']]: SITE + '/' + build_articles.path(b) for b in pair}
-    want['x-default'] = want['en']
+    if 'en' in want:
+        want['x-default'] = want['en']
     got = {l['hreflang']: l['href'] for l in p.links if l.get('rel') == 'alternate' and l.get('hreflang')}
     if got != want:
         bad(name, 'article language alternates do not match its actual translations')

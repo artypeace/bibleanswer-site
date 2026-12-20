@@ -70,7 +70,7 @@ def stamp(date,lang):
  return f'{month} {d.day}, {d.year}' if lang=='fil' else f'{d.day} de {month} de {d.year}' if lang in ('es','pt') else f'{d.day} {month} {d.year}'
 def alternatives(cfg,pages,current):
  urls={a['lang']:cfg['siteUrl'].rstrip('/')+'/'+path(a) for a in pages}
- return ''.join(f'<link rel="alternate" hreflang="{LANG_CODE[lang]}" href="{E(url)}">\n' for lang,url in urls.items())+f'<link rel="alternate" hreflang="x-default" href="{E(urls["en"])}">\n'
+ return ''.join(f'<link rel="alternate" hreflang="{LANG_CODE[lang]}" href="{E(url)}">\n' for lang,url in urls.items())+(f'<link rel="alternate" hreflang="x-default" href="{E(urls["en"])}">\n' if 'en' in urls else '')
 def navigation(lang,pages,language_path=None):
  u=UI[lang]
  link_path=language_path or (lambda a:path(a) if a.get('slug') else hub(a['lang']))
@@ -146,6 +146,6 @@ def sitemap_rows(root,cfg):
  groups=[[dict(lang=l,slug=None,date=max(a['date'] for a in all_articles)) for l in LANGS]]+[[a for a in all_articles if a['key']==key] for key in dict.fromkeys(a['key'] for a in all_articles)]
  for group in groups:
   urls={a['lang']:site+'/'+(path(a) if a['slug'] else hub(a['lang'])) for a in group}
-  alts=''.join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_CODE[l]}" href="{url}"/>' for l,url in urls.items())+f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{urls["en"]}"/>'
+  alts=''.join(f'\n    <xhtml:link rel="alternate" hreflang="{LANG_CODE[l]}" href="{url}"/>' for l,url in urls.items())+(f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{urls["en"]}"/>' if 'en' in urls else '')
   for a in group:rows.append(f'  <url>\n    <loc>{urls[a["lang"]]}</loc>{alts}\n    <lastmod>{a["date"]}</lastmod>\n  </url>')
  return rows
