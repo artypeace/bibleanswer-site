@@ -9528,5 +9528,1702 @@
         ]
       }
     ]
+  },
+  {
+    "lang": "en",
+    "key": "christmas-luke-2",
+    "slug": "christmas-story-luke-2",
+    "title": "What does Luke 2 say about the birth of Jesus?",
+    "seo_title": "The Christmas story in Luke 2: meaning and verses",
+    "description": "Read the Christmas story in Luke 2: the birth in Bethlehem, the manger, the angels and the shepherds, and what this account says about God coming near.",
+    "lead": "Luke tells the birth of Jesus in a few quiet sentences: a long journey, a crowded town, a baby laid in a manger. Then heaven opens over a field, and the first people to hear the news are shepherds working through the night.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "A birth with no room to spare",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-LUK-2-6-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Joseph and Mary had travelled from Nazareth to Bethlehem, the town of David, because of a census ordered by Caesar Augustus (Luke 2:1–5). Luke does not dwell on the hardship. He simply notes that the child was born where there was no room and laid in a feeding trough."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Good news told first to shepherds",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-LUK-2-8-14.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Shepherds were ordinary working people keeping watch at night. The angel’s first words to them are “Do not be afraid!” The news is for “all the people”, and the sign is surprisingly humble: a baby in a manger."
+          },
+          {
+            "type": "paragraph",
+            "text": "The song of the angels joins two things: glory to God in the highest and peace on earth. In Luke’s Gospel the birth of Jesus is the beginning of that peace between God and people."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Reading the Christmas story this year",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-LUK-2-15-16.json",
+            "expanded": false
+          },
+          {
+            "type": "passage",
+            "source": "en-LUK-2-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "The shepherds went to see for themselves. Mary kept these things and pondered them. You can do both. Read Luke 2:1–20 aloud, perhaps with your family, and stop at one phrase that stays with you. Then, like Mary, carry it through the week and bring it back to God in prayer."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-plan-luke",
+    "related_keys": [
+      "first-gospel",
+      "gratitude",
+      "new-year"
+    ],
+    "category": "Christmas",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "en",
+    "key": "psalm-91-or-90",
+    "slug": "psalm-91-meaning",
+    "title": "What does Psalm 91 mean?",
+    "seo_title": "Psalm 91 meaning: the shelter of the Most High",
+    "description": "Read Psalm 91 in context: the shelter of the Most High, the promise of angels and God’s own answer at the end. What the psalm promises and how Jesus read it.",
+    "lead": "Psalm 91 is a psalm of trust. It begins with a person who makes God their home and ends with God himself speaking: “I will be with him in trouble.” In the Russian Synodal Bible the same psalm is numbered 90.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "A psalm about where you live",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-PSA-91-1-2.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "The psalm opens with pictures of shelter: a refuge, a fortress, a shadow. The person in this psalm does not visit God only in a crisis; they dwell with him. The verses that follow describe dangers by night and by day and the care that surrounds the one who trusts."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "A promise, not a lucky charm",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-PSA-91-9-13.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "When the devil tempted Jesus in the wilderness, he quoted verses 11 and 12 and urged Jesus to throw himself down from the temple. Jesus answered with another Scripture:"
+          },
+          {
+            "type": "passage",
+            "source": "en-MAT-4-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "The psalm is not a formula that makes God prove himself, and faithful people in the Bible still knew illness, loss and danger. Psalm 91 does not deny that. Its last verses show what God promises in every case: his presence, his answer and his salvation."
+          },
+          {
+            "type": "passage",
+            "source": "en-PSA-91-14-16.json",
+            "expanded": false
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Praying Psalm 91",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Read the first two verses slowly and make verse 2 your own words: “You are my refuge and my fortress.” If you are afraid tonight, tell God what you fear, then read verse 15 again. Many people pray this psalm before sleep, before a journey or at a hospital bedside."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-gate",
+    "related_keys": [
+      "psalm23",
+      "anxiety",
+      "evening-prayer"
+    ],
+    "category": "Understanding a psalm",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "en",
+    "key": "lords-prayer",
+    "slug": "lords-prayer-meaning",
+    "title": "What does the Lord’s Prayer mean?",
+    "seo_title": "The Lord’s Prayer: Matthew 6:9–13 explained",
+    "description": "Read the Lord’s Prayer in Matthew 6:9–13 and see what each line asks for: God’s name, his kingdom, daily bread, forgiveness and rescue from evil.",
+    "lead": "Jesus gave his disciples a short prayer they could say every day. It begins with God and then asks for what we need: bread, forgiveness and protection. It is a prayer to repeat and also a pattern for our own words.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "A prayer the disciples asked for",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-LUK-11-1.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "In Matthew the prayer comes in the Sermon on the Mount, right after Jesus warns against long and showy prayers (Matthew 6:5–8). God already knows what we need, so a prayer does not have to be long to be real."
+          },
+          {
+            "type": "passage",
+            "source": "en-MAT-6-9-13.json",
+            "expanded": true
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "What each line asks",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "“Our Father” places us in a family. We pray as children, and we pray together, not alone. The first requests are about God: that his name be honored, that his kingdom come and that his will be done on earth as it is in heaven."
+          },
+          {
+            "type": "paragraph",
+            "text": "Then the prayer turns to daily life. Daily bread is what we need for today, not for the whole year. Forgiveness is asked for and given in the same sentence. The last line asks God to keep us from temptation and to deliver us from the evil one. Many translations and churches end with a line of praise to God for the kingdom, the power and the glory; the oldest manuscripts of Matthew do not include it."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Praying it slowly",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pray the Lord’s Prayer one line at a time and add a sentence of your own after each line. After “daily bread”, name what you need today. After the line about forgiveness, name one person you are trying to forgive. A familiar prayer becomes a real conversation again."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-script",
+    "related_keys": [
+      "prayer-without-words",
+      "forgiveness",
+      "morning"
+    ],
+    "category": "Prayer",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "en",
+    "key": "new-year",
+    "slug": "bible-verses-for-the-new-year",
+    "title": "Which Bible verses fit the start of a new year?",
+    "seo_title": "Bible verses for the New Year, in context",
+    "description": "Bible verses for the new year: Isaiah 43:18–19, Lamentations 3:22–23, Psalm 90:12 and Philippians 3:13–14, read in context, with a simple way to pray them.",
+    "lead": "A new year raises two questions: what to leave behind and what to hope for. These passages answer from different sides: God makes things new, his mercies are new every morning, our days are numbered, and the goal is still ahead.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "God is doing something new",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-ISA-43-18-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Isaiah spoke to exiles who remembered how God once led Israel through the sea. Now God tells them not to live only in the past: he will make a way in the wilderness. The promise does not erase what happened; it opens a road forward."
+          },
+          {
+            "type": "passage",
+            "source": "en-LAM-3-22-23.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Lamentations was written after Jerusalem fell. In the middle of grief the writer remembers that God’s mercies are new every morning. A new year is a larger version of what every morning already offers."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Counting our days and pressing on",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "en-PSA-90-12.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Psalm 90 is a prayer of Moses about how short life is. Counting our days is not meant to frighten us. It helps us spend our time on what matters and ask God for wisdom."
+          },
+          {
+            "type": "passage",
+            "source": "en-PHP-3-13-14.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Paul wrote this from prison. Forgetting what is behind does not mean pretending the past never happened. It means not letting old failures, or old successes, keep us from following Christ today."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "A short New Year practice",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Write two short lists: what you want to leave behind and what you want to grow in. Read Psalm 90:12 and ask God for wisdom for the year ahead. Then choose one of these passages to read every Monday in January, and notice how it speaks differently as the weeks go by."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-timeline",
+    "related_keys": [
+      "morning",
+      "wisdom",
+      "christmas-luke-2"
+    ],
+    "category": "New Year",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "es",
+    "key": "christmas-luke-2",
+    "slug": "historia-de-navidad-lucas-2",
+    "title": "¿Qué dice Lucas 2 sobre el nacimiento de Jesús?",
+    "seo_title": "La historia de Navidad en Lucas 2: significado",
+    "description": "Lee la historia de Navidad en Lucas 2: el nacimiento en Belén, el pesebre, los ángeles y los pastores, y lo que este relato dice de Dios que se acerca.",
+    "lead": "Lucas cuenta el nacimiento de Jesús en pocas frases sencillas: un viaje largo, un pueblo lleno, un niño acostado en un pesebre. Después el cielo se abre sobre un campo, y los primeros en oír la noticia son pastores que trabajan de noche.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Un nacimiento sin lugar",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-LUK-2-6-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "José y María habían viajado de Nazaret a Belén, la ciudad de David, por el censo que ordenó César Augusto (Lucas 2:1–5). Lucas no se detiene en las dificultades. Solo dice que el niño nació donde no había lugar y que lo acostaron en un pesebre, el lugar donde comían los animales."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Una buena noticia anunciada primero a los pastores",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-LUK-2-8-14.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Los pastores eran gente sencilla que trabajaba de noche. Las primeras palabras del ángel son «No temáis». La noticia es «para todo el pueblo», y la señal es sorprendentemente humilde: un niño en un pesebre."
+          },
+          {
+            "type": "paragraph",
+            "text": "El canto de los ángeles une dos cosas: la gloria a Dios en las alturas y la paz en la tierra. En el Evangelio de Lucas, el nacimiento de Jesús es el comienzo de esa paz entre Dios y las personas."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Leer la historia de Navidad este año",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-LUK-2-15-16.json",
+            "expanded": false
+          },
+          {
+            "type": "passage",
+            "source": "es-LUK-2-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Los pastores fueron a ver con sus propios ojos. María guardaba todo en su corazón. Puedes hacer las dos cosas. Lee Lucas 2:1–20 en voz alta, quizá en familia, y detente en una frase que te toque. Luego, como María, llévala contigo durante la semana y vuelve a ella en oración."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-plan-luke",
+    "related_keys": [
+      "first-gospel",
+      "gratitude",
+      "new-year"
+    ],
+    "category": "Navidad",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "es",
+    "key": "psalm-91-or-90",
+    "slug": "salmo-91-significado",
+    "title": "¿Qué significa el Salmo 91?",
+    "seo_title": "Salmo 91: significado y explicación",
+    "description": "Lee el Salmo 91 en su contexto: el abrigo del Altísimo, la promesa de los ángeles y la respuesta de Dios al final. Qué promete el salmo y cómo lo leyó Jesús.",
+    "lead": "El Salmo 91 es un salmo de confianza. Empieza con una persona que hace de Dios su hogar y termina con Dios mismo que habla: «con él estaré yo en la angustia».",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Un salmo sobre dónde vivimos",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-PSA-91-1-2.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "El salmo empieza con imágenes de refugio: el abrigo, la sombra, el castillo. La persona de este salmo no busca a Dios solo en la crisis; vive con él. Los versículos siguientes hablan de peligros de noche y de día, y del cuidado que rodea al que confía."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Una promesa, no un amuleto",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-PSA-91-9-13.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Cuando el diablo tentó a Jesús en el desierto, citó los versículos 11 y 12 y le propuso lanzarse desde el templo. Jesús respondió con otra palabra de la Escritura:"
+          },
+          {
+            "type": "passage",
+            "source": "es-MAT-4-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "El salmo no es una fórmula para obligar a Dios a demostrar algo. También los fieles de la Biblia conocieron la enfermedad, la pérdida y el peligro, y el Salmo 91 no lo niega. Sus últimos versículos muestran lo que Dios promete en todo caso: su presencia, su respuesta y su salvación."
+          },
+          {
+            "type": "passage",
+            "source": "es-PSA-91-14-16.json",
+            "expanded": false
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Orar con el Salmo 91",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Lee despacio los dos primeros versículos y haz tuyas las palabras del versículo 2: «Esperanza mía, y castillo mío». Si esta noche tienes miedo, dile a Dios qué temes y vuelve a leer el versículo 15. Muchas personas oran este salmo antes de dormir, antes de un viaje o junto a la cama de un enfermo."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-gate",
+    "related_keys": [
+      "psalm23",
+      "anxiety",
+      "evening-prayer"
+    ],
+    "category": "Comprender un salmo",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "es",
+    "key": "lords-prayer",
+    "slug": "padre-nuestro-significado",
+    "title": "¿Qué significa el Padre nuestro?",
+    "seo_title": "El Padre nuestro: Mateo 6:9–13 explicado",
+    "description": "Lee el Padre nuestro en Mateo 6:9–13 y descubre qué pide cada frase: el nombre de Dios, su reino, el pan de cada día, el perdón y la ayuda frente al mal.",
+    "lead": "Jesús dio a sus discípulos una oración breve para decir cada día. Empieza por Dios y después pide lo que necesitamos: pan, perdón y protección. Es una oración para repetir y también un modelo para nuestras propias palabras.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Una oración que pidieron los discípulos",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-LUK-11-1.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "En Mateo, la oración forma parte del Sermón del Monte, justo después de que Jesús advierte contra las oraciones largas y hechas para que otros las vean (Mateo 6:5–8). Dios ya sabe lo que necesitamos; una oración no tiene que ser larga para ser verdadera."
+          },
+          {
+            "type": "passage",
+            "source": "es-MAT-6-9-13.json",
+            "expanded": true
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Qué pide cada frase",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "«Padre nuestro» nos coloca en una familia: oramos como hijos y oramos juntos. Las primeras peticiones son sobre Dios: que su nombre sea santificado, que venga su reino y que se haga su voluntad en la tierra."
+          },
+          {
+            "type": "paragraph",
+            "text": "Después la oración baja a la vida diaria. El pan cotidiano es lo que necesitamos para hoy. El perdón se pide y se da en la misma frase. La última petición pide no caer en tentación y ser librados del mal. La Reina-Valera termina con una alabanza: «porque tuyo es el reino, y el poder, y la gloria, por todos los siglos». Los manuscritos más antiguos de Mateo no la incluyen, pero muchas iglesias la dicen al orar."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Orarlo despacio",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ora el Padre nuestro frase por frase y añade después de cada una una frase tuya. Después de «el pan», nombra lo que necesitas hoy. Después del perdón, nombra a una persona a la que intentas perdonar. Así una oración conocida vuelve a ser una conversación."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-script",
+    "related_keys": [
+      "prayer-without-words",
+      "forgiveness",
+      "morning"
+    ],
+    "category": "Oración",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "es",
+    "key": "new-year",
+    "slug": "versiculos-para-el-ano-nuevo",
+    "title": "¿Qué versículos leer al empezar el año?",
+    "seo_title": "Versículos para el Año Nuevo, en su contexto",
+    "description": "Versículos para el año nuevo: Isaías 43:18–19, Lamentaciones 3:22–23, Salmos 90:12 y Filipenses 3:13–14, leídos en su contexto, con una forma sencilla de orar.",
+    "lead": "Un año nuevo trae dos preguntas: qué dejar atrás y qué esperar. Estos pasajes responden desde distintos lados: Dios hace cosas nuevas, sus misericordias son nuevas cada mañana, nuestros días están contados y la meta sigue delante.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Dios hace algo nuevo",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-ISA-43-18-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Isaías habló a exiliados que recordaban cómo Dios había sacado a Israel por el mar. Ahora Dios les dice que no vivan solo en el pasado: abrirá camino en el desierto. La promesa no borra lo que pasó; abre un camino hacia adelante."
+          },
+          {
+            "type": "passage",
+            "source": "es-LAM-3-22-23.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Lamentaciones se escribió después de la caída de Jerusalén. En medio del dolor, el autor recuerda que las misericordias de Dios son nuevas cada mañana. Un año nuevo es una versión grande de lo que ya ofrece cada mañana."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Contar los días y seguir adelante",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "es-PSA-90-12.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "El Salmo 90 es una oración de Moisés sobre lo breve de la vida. Contar los días no busca asustarnos. Nos ayuda a usar el tiempo en lo que importa y a pedir sabiduría a Dios."
+          },
+          {
+            "type": "passage",
+            "source": "es-PHP-3-13-14.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Pablo escribió estas palabras desde la cárcel. Olvidar lo que queda atrás no es fingir que el pasado no existió. Es no dejar que los fracasos, ni los éxitos, de antes nos impidan seguir a Cristo hoy."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Una práctica sencilla para el año nuevo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Escribe dos listas cortas: lo que quieres dejar atrás y aquello en lo que quieres crecer. Lee Salmos 90:12 y pide a Dios sabiduría para el año. Después elige uno de estos pasajes para leerlo cada lunes de enero y fíjate cómo te habla de forma distinta con las semanas."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-timeline",
+    "related_keys": [
+      "morning",
+      "wisdom",
+      "christmas-luke-2"
+    ],
+    "category": "Año Nuevo",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "pt",
+    "key": "christmas-luke-2",
+    "slug": "historia-do-natal-lucas-2",
+    "title": "O que Lucas 2 diz sobre o nascimento de Jesus?",
+    "seo_title": "A história do Natal em Lucas 2: significado",
+    "description": "Leia a história do Natal em Lucas 2: o nascimento em Belém, a manjedoura, os anjos e os pastores, e o que esse relato diz sobre Deus que se aproxima de nós.",
+    "lead": "Lucas conta o nascimento de Jesus em poucas frases simples: uma longa viagem, uma cidade cheia, um bebê deitado numa manjedoura. Depois o céu se abre sobre um campo, e os primeiros a ouvir a notícia são pastores que trabalham à noite.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Um nascimento sem lugar",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-LUK-2-6-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "José e Maria viajaram de Nazaré até Belém, a cidade de Davi, por causa do recenseamento ordenado por César Augusto (Lucas 2:1–5). Lucas não se demora nas dificuldades. Ele só conta que o menino nasceu onde não havia lugar e foi deitado numa manjedoura, o cocho dos animais."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Uma boa notícia contada primeiro aos pastores",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-LUK-2-8-12.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Os pastores eram gente simples que vigiava o rebanho durante a noite. As primeiras palavras do anjo são «Não temais». A notícia é «para todo o povo», e o sinal é surpreendentemente humilde: um menino numa manjedoura."
+          },
+          {
+            "type": "paragraph",
+            "text": "Logo depois, uma multidão de anjos louva a Deus e anuncia paz na terra (Lucas 2:13–14). No Evangelho de Lucas, o nascimento de Jesus é o começo dessa paz entre Deus e as pessoas."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Ler a história do Natal neste ano",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-LUK-2-15-16.json",
+            "expanded": false
+          },
+          {
+            "type": "passage",
+            "source": "pt-LUK-2-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Os pastores foram ver com os próprios olhos. Maria guardava tudo no coração. Você pode fazer as duas coisas. Leia Lucas 2:1–20 em voz alta, talvez com a família, e pare numa frase que tocar você. Depois, como Maria, leve essa frase com você durante a semana e volte a ela em oração."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-plan-luke",
+    "related_keys": [
+      "first-gospel",
+      "gratitude",
+      "new-year"
+    ],
+    "category": "Natal",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "pt",
+    "key": "psalm-91-or-90",
+    "slug": "salmo-91-explicacao",
+    "title": "O que significa o Salmo 91?",
+    "seo_title": "Salmo 91: explicação e significado",
+    "description": "Leia o Salmo 91 no contexto: o esconderijo do Altíssimo, a promessa dos anjos e a resposta de Deus no final. O que o salmo promete e como Jesus o leu.",
+    "lead": "O Salmo 91 é um salmo de confiança. Começa com alguém que faz de Deus a sua casa e termina com o próprio Deus falando: «estarei com ele na angústia».",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Um salmo sobre onde moramos",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-PSA-91-1.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "O salmo começa com imagens de abrigo: o esconderijo, a sombra, o refúgio, a fortaleza. A pessoa deste salmo não procura Deus só na crise; ela mora com ele. Os versículos seguintes falam de perigos de noite e de dia, e do cuidado que cerca quem confia."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Uma promessa, não um amuleto",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-PSA-91-9-13.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Quando o diabo tentou Jesus no deserto, citou os versículos 11 e 12 e propôs que ele se jogasse do templo. Jesus respondeu com outra palavra da Escritura: «Não tentarás o Senhor, teu Deus» (Mateus 4:7)."
+          },
+          {
+            "type": "paragraph",
+            "text": "O salmo não é uma fórmula para obrigar Deus a provar alguma coisa. Os fiéis da Bíblia também conheceram doença, perda e perigo, e o Salmo 91 não nega isso. Os últimos versículos mostram o que Deus promete em qualquer situação: sua presença, sua resposta e sua salvação."
+          },
+          {
+            "type": "passage",
+            "source": "pt-PSA-91-15.json",
+            "expanded": false
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Orar com o Salmo 91",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Leia devagar o primeiro versículo e diga a Deus, com suas palavras, que ele é o seu refúgio. Se hoje à noite você está com medo, conte a Deus o que teme e leia de novo o versículo 15. Muitas pessoas oram este salmo antes de dormir, antes de uma viagem ou ao lado de alguém doente."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-gate",
+    "related_keys": [
+      "psalm23",
+      "anxiety",
+      "evening-prayer"
+    ],
+    "category": "Entender um salmo",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "pt",
+    "key": "lords-prayer",
+    "slug": "pai-nosso-explicacao",
+    "title": "O que significa o Pai Nosso?",
+    "seo_title": "O Pai Nosso: Mateus 6:9–13 explicado",
+    "description": "Leia o Pai Nosso em Mateus 6:9–13 e veja o que cada frase pede: o nome de Deus, o seu Reino, o pão de cada dia, o perdão e a proteção contra o mal.",
+    "lead": "Jesus deu aos discípulos uma oração curta para dizer todos os dias. Ela começa por Deus e depois pede o que precisamos: pão, perdão e proteção. É uma oração para repetir e também um modelo para as nossas próprias palavras.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Uma oração que os discípulos pediram",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-LUK-11-1.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Em Mateus, a oração faz parte do Sermão do Monte, logo depois de Jesus advertir contra orações longas e feitas para serem vistas (Mateus 6:5–8). Deus já sabe do que precisamos; uma oração não precisa ser longa para ser verdadeira."
+          },
+          {
+            "type": "passage",
+            "source": "pt-MAT-6-9-13.json",
+            "expanded": true
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "O que cada frase pede",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "«Pai nosso» nos coloca numa família: oramos como filhos e oramos juntos. Os primeiros pedidos são sobre Deus: que o seu nome seja santificado, que venha o seu Reino e que a sua vontade seja feita na terra."
+          },
+          {
+            "type": "paragraph",
+            "text": "Depois a oração desce à vida diária. O pão de cada dia é o que precisamos para hoje. O perdão é pedido e oferecido na mesma frase. O último pedido é não cair em tentação e ser livre do mal. A oração termina com um louvor: «Porque teu é o Reino, o poder, e a glória, para sempre». Os manuscritos mais antigos de Mateus não trazem essa frase, mas muitas igrejas a dizem na oração."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Orar devagar",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ore o Pai Nosso frase por frase e acrescente depois de cada uma uma frase sua. Depois do pão, diga do que você precisa hoje. Depois do perdão, lembre de uma pessoa que você está tentando perdoar. Assim uma oração conhecida volta a ser uma conversa."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-script",
+    "related_keys": [
+      "prayer-without-words",
+      "forgiveness",
+      "morning"
+    ],
+    "category": "Oração",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "pt",
+    "key": "new-year",
+    "slug": "versiculos-para-o-ano-novo",
+    "title": "Quais versículos ler no começo do ano?",
+    "seo_title": "Versículos para o Ano Novo, no contexto",
+    "description": "Versículos para o ano novo: Isaías 43:18–19 e Lamentações 3:22–23 lidos no contexto, com ideias de Salmos 90 e Filipenses 3 e um jeito simples de orar.",
+    "lead": "Um ano novo traz duas perguntas: o que deixar para trás e o que esperar. Estes textos respondem de lados diferentes: Deus faz coisas novas, e as suas misericórdias se renovam a cada manhã.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Deus faz uma coisa nova",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-ISA-43-18-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Isaías falou a exilados que lembravam como Deus tinha tirado Israel pelo mar. Agora Deus diz que não vivam só no passado: ele vai abrir um caminho no deserto. A promessa não apaga o que aconteceu; abre um caminho para a frente."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Misericórdia nova a cada manhã",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "pt-LAM-3-22-23.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Lamentações foi escrito depois da queda de Jerusalém. No meio da dor, o autor lembra que as misericórdias de Deus se renovam a cada manhã. Um ano novo é uma versão grande do que cada manhã já oferece."
+          },
+          {
+            "type": "paragraph",
+            "text": "Outros dois textos ajudam no começo do ano. No Salmo 90, Moisés pede a Deus que nos ensine a contar os nossos dias, para viver com sabedoria. Em Filipenses 3:13–14, Paulo diz que esquece o que ficou para trás e avança para o que está adiante, rumo ao alvo em Cristo."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Uma prática simples para o ano novo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Escreva duas listas curtas: o que você quer deixar para trás e em que quer crescer. Leia Lamentações 3:22–23 e agradeça por uma misericórdia que você recebeu no ano que passou. Depois escolha um desses textos para ler toda segunda-feira de janeiro e perceba como ele fala de um jeito diferente a cada semana."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-timeline",
+    "related_keys": [
+      "morning",
+      "wisdom",
+      "christmas-luke-2"
+    ],
+    "category": "Ano Novo",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fr",
+    "key": "christmas-luke-2",
+    "slug": "recit-de-noel-luc-2",
+    "title": "Que dit Luc 2 sur la naissance de Jésus ?",
+    "seo_title": "Le récit de Noël dans Luc 2 : sens et versets",
+    "description": "Lisez le récit de Noël dans Luc 2 : la naissance à Bethléhem, la crèche, les anges et les bergers, et ce que ce récit dit de Dieu qui se fait proche.",
+    "lead": "Luc raconte la naissance de Jésus en quelques phrases sobres : un long voyage, une ville pleine, un enfant couché dans une crèche. Puis le ciel s’ouvre au-dessus d’un champ, et les premiers à entendre la nouvelle sont des bergers qui veillent la nuit.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Une naissance sans place",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-LUK-2-6-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Joseph et Marie étaient venus de Nazareth à Bethléhem, la ville de David, à cause du recensement ordonné par César Auguste (Luc 2:1–5). Luc ne s’attarde pas sur les difficultés. Il note seulement que l’enfant est né là où il n’y avait pas de place et qu’il a été couché dans une mangeoire."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Une bonne nouvelle annoncée d’abord aux bergers",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-LUK-2-8-14.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Les bergers étaient des gens simples qui travaillaient la nuit. Les premiers mots de l’ange sont « Ne craignez point ». La nouvelle est « pour tout le peuple », et le signe est étonnamment humble : un enfant couché dans une crèche."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le chant des anges unit deux choses : la gloire de Dieu dans les lieux très hauts et la paix sur la terre. Dans l’Évangile de Luc, la naissance de Jésus est le début de cette paix entre Dieu et les hommes."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Lire le récit de Noël cette année",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-LUK-2-15-16.json",
+            "expanded": false
+          },
+          {
+            "type": "passage",
+            "source": "fr-LUK-2-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Les bergers sont allés voir par eux-mêmes. Marie gardait tout cela dans son cœur. Vous pouvez faire les deux. Lisez Luc 2:1–20 à voix haute, peut-être en famille, et arrêtez-vous sur une phrase qui vous touche. Puis, comme Marie, gardez-la avec vous toute la semaine et revenez-y dans la prière."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-plan-luke",
+    "related_keys": [
+      "first-gospel",
+      "gratitude",
+      "new-year"
+    ],
+    "category": "Noël",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fr",
+    "key": "psalm-91-or-90",
+    "slug": "psaume-91-explication",
+    "title": "Que signifie le Psaume 91 ?",
+    "seo_title": "Psaume 91 : explication et sens",
+    "description": "Lisez le Psaume 91 dans son contexte : l’abri du Très-Haut, la promesse des anges et la réponse de Dieu à la fin. Ce que promet le psaume et comment Jésus l’a lu.",
+    "lead": "Le Psaume 91 est un psaume de confiance. Il commence par quelqu’un qui fait de Dieu sa demeure et se termine par Dieu lui-même qui parle : « Je serai avec lui dans la détresse ».",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Un psaume sur le lieu où l’on demeure",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-PSA-91-1-2.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Le psaume s’ouvre sur des images d’abri : l’ombre, le refuge, la forteresse. La personne de ce psaume ne cherche pas Dieu seulement dans la crise ; elle demeure avec lui. Les versets suivants parlent des dangers de la nuit et du jour, et de la protection qui entoure celui qui se confie en Dieu."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Une promesse, pas un porte-bonheur",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-PSA-91-9-13.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Quand le diable a tenté Jésus dans le désert, il a cité les versets 11 et 12 et lui a proposé de se jeter du haut du temple. Jésus a répondu par une autre parole de l’Écriture :"
+          },
+          {
+            "type": "passage",
+            "source": "fr-MAT-4-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Le psaume n’est pas une formule pour obliger Dieu à prouver quelque chose. Les croyants de la Bible ont eux aussi connu la maladie, le deuil et le danger, et le Psaume 91 ne le nie pas. Ses derniers versets disent ce que Dieu promet en toute situation : sa présence, sa réponse et son salut."
+          },
+          {
+            "type": "passage",
+            "source": "fr-PSA-91-14-16.json",
+            "expanded": false
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Prier avec le Psaume 91",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Lisez lentement les deux premiers versets et faites vôtres les mots du verset 2 : « Mon refuge et ma forteresse ». Si vous avez peur ce soir, dites à Dieu ce que vous craignez, puis relisez le verset 15. Beaucoup prient ce psaume avant de dormir, avant un voyage ou au chevet d’un malade."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-gate",
+    "related_keys": [
+      "psalm23",
+      "anxiety",
+      "evening-prayer"
+    ],
+    "category": "Comprendre un psaume",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fr",
+    "key": "lords-prayer",
+    "slug": "notre-pere-explication",
+    "title": "Que signifie le Notre Père ?",
+    "seo_title": "Le Notre Père : Matthieu 6:9–13 expliqué",
+    "description": "Lisez le Notre Père dans Matthieu 6:9–13 et voyez ce que demande chaque phrase : le nom de Dieu, son règne, le pain quotidien, le pardon et la délivrance du mal.",
+    "lead": "Jésus a donné à ses disciples une prière courte à dire chaque jour. Elle commence par Dieu, puis demande ce dont nous avons besoin : le pain, le pardon et la protection. C’est une prière à répéter et aussi un modèle pour nos propres mots.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Une prière demandée par les disciples",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-LUK-11-1.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Chez Matthieu, la prière fait partie du Sermon sur la montagne, juste après que Jésus a mis en garde contre les prières longues et faites pour être vues (Matthieu 6:5–8). Dieu sait déjà ce dont nous avons besoin ; une prière n’a pas besoin d’être longue pour être vraie."
+          },
+          {
+            "type": "passage",
+            "source": "fr-MAT-6-9-13.json",
+            "expanded": true
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Ce que demande chaque phrase",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "« Notre Père » nous place dans une famille : nous prions comme des enfants, et nous prions ensemble. Les premières demandes concernent Dieu : que son nom soit sanctifié, que son règne vienne et que sa volonté soit faite sur la terre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Puis la prière rejoint la vie de tous les jours. Le pain quotidien, c’est ce dont nous avons besoin pour aujourd’hui. Le pardon est demandé et accordé dans la même phrase. La dernière demande est d’être gardés de la tentation et délivrés du malin. La version Segond se termine par une louange : « Car c’est à toi qu’appartiennent, dans tous les siècles, le règne, la puissance et la gloire ». Les plus anciens manuscrits de Matthieu ne la contiennent pas, mais beaucoup d’Églises la disent dans la prière."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Le prier lentement",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Priez le Notre Père phrase par phrase et ajoutez après chacune une phrase à vous. Après le pain, nommez ce dont vous avez besoin aujourd’hui. Après le pardon, pensez à une personne à qui vous essayez de pardonner. Une prière familière redevient une vraie conversation."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-script",
+    "related_keys": [
+      "prayer-without-words",
+      "forgiveness",
+      "morning"
+    ],
+    "category": "Prière",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fr",
+    "key": "new-year",
+    "slug": "versets-pour-la-nouvelle-annee",
+    "title": "Quels versets lire au début de l’année ?",
+    "seo_title": "Versets bibliques pour la nouvelle année",
+    "description": "Versets pour la nouvelle année : Ésaïe 43:18–19, Lamentations 3:22–23, Psaume 90:12 et Philippiens 3:13–14, lus dans leur contexte, avec une façon simple de prier.",
+    "lead": "Une nouvelle année pose deux questions : que laisser derrière soi, et qu’espérer ? Ces passages y répondent de plusieurs côtés : Dieu fait une chose nouvelle, ses compassions se renouvellent chaque matin, nos jours sont comptés, et le but est encore devant nous.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Dieu fait une chose nouvelle",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-ISA-43-18-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Ésaïe parlait à des exilés qui se souvenaient de la sortie d’Égypte. Dieu leur dit de ne pas vivre seulement dans le passé : il va mettre un chemin dans le désert. La promesse n’efface pas ce qui est arrivé ; elle ouvre une route vers l’avant."
+          },
+          {
+            "type": "passage",
+            "source": "fr-LAM-3-22-23.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Les Lamentations ont été écrites après la chute de Jérusalem. Au cœur du deuil, l’auteur se souvient que les compassions de Dieu se renouvellent chaque matin. Une nouvelle année est une grande version de ce que chaque matin offre déjà."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Compter ses jours et courir vers le but",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fr-PSA-90-12.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Le Psaume 90 est une prière de Moïse sur la brièveté de la vie. Compter nos jours ne cherche pas à nous faire peur. Cela nous aide à donner notre temps à ce qui compte et à demander à Dieu la sagesse."
+          },
+          {
+            "type": "passage",
+            "source": "fr-PHP-3-13-14.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Paul a écrit ces mots en prison. Oublier ce qui est en arrière, ce n’est pas faire comme si le passé n’avait pas existé. C’est ne pas laisser les échecs, ni les réussites, d’hier nous empêcher de suivre le Christ aujourd’hui."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Une pratique simple pour la nouvelle année",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Écrivez deux listes courtes : ce que vous voulez laisser derrière vous et ce en quoi vous voulez grandir. Lisez le Psaume 90:12 et demandez à Dieu la sagesse pour l’année. Puis choisissez l’un de ces passages pour le relire chaque lundi de janvier, et remarquez comme il vous parle autrement au fil des semaines."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-timeline",
+    "related_keys": [
+      "morning",
+      "wisdom",
+      "christmas-luke-2"
+    ],
+    "category": "Nouvel An",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "ru",
+    "key": "christmas-luke-2",
+    "slug": "rozhdestvo-v-evangelii-ot-luki",
+    "title": "Что Евангелие от Луки говорит о Рождестве?",
+    "seo_title": "Рождество в Евангелии от Луки: смысл, глава 2",
+    "description": "Прочитайте рассказ о Рождестве во 2-й главе Евангелия от Луки: Вифлеем, ясли, ангелы и пастухи. Что этот рассказ говорит о Боге, Который пришёл близко.",
+    "lead": "Лука рассказывает о Рождестве в нескольких простых фразах: долгий путь, переполненный город, Младенец в яслях. Потом над полем открывается небо, и первыми весть слышат пастухи, которые работали ночью. В России Рождество Христово празднуют 7 января.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Рождение там, где не было места",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-LUK-2-6-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Иосиф и Мария пришли из Назарета в Вифлеем, город Давидов, из-за переписи, которую объявил кесарь Август (Лк. 2:1–5). Лука не говорит о трудностях пути. Он только отмечает, что Младенец родился там, где не нашлось места, и Его положили в ясли — кормушку для скота."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Добрая весть сначала для пастухов",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-LUK-2-8-14.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Пастухи были простыми людьми, которые ночью стерегли стадо. Первые слова Ангела — «не бойтесь». Радость будет «всем людям», а знак удивительно скромный: Младенец в яслях."
+          },
+          {
+            "type": "paragraph",
+            "text": "Песнь ангелов соединяет две вещи: славу Богу в вышних и мир на земле. В Евангелии от Луки Рождество — начало этого мира между Богом и людьми."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Как прочитать рассказ о Рождестве в этом году",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-LUK-2-15-16.json",
+            "expanded": false
+          },
+          {
+            "type": "passage",
+            "source": "ru-LUK-2-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Пастухи пошли и увидели сами. Мария сохраняла услышанное в сердце. Можно сделать и то и другое. Прочитайте вслух Лк. 2:1–20, например всей семьёй в Сочельник, и остановитесь на одной фразе, которая вас тронула. Потом, как Мария, носите её с собой всю неделю и возвращайтесь к ней в молитве."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-plan-luke",
+    "related_keys": [
+      "first-gospel",
+      "gratitude",
+      "new-year"
+    ],
+    "category": "Рождество",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "ru",
+    "key": "psalm-91-or-90",
+    "slug": "psalom-90-smysl",
+    "title": "О чём Псалом 90 «Живый в помощи»?",
+    "seo_title": "Псалом 90 (91): смысл и толкование",
+    "description": "Прочитайте Псалом 90 («Живый в помощи») в контексте: покров Всевышнего, обещание об ангелах и ответ Бога в конце. Что обещает псалом и почему он не оберег.",
+    "lead": "Псалом 90 — псалом доверия. Многие знают его по церковнославянским словам «Живый в помощи Вышняго». Он начинается с человека, для которого Бог — дом, и заканчивается словами Самого Бога: «с ним Я в скорби». В западных переводах это Псалом 91.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Псалом о том, где мы живём",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-PSA-90-1-2.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Псалом открывается образами укрытия: кров, сень, прибежище, защита. Человек в этом псалме не вспоминает о Боге только в беде — он живёт под Его покровом. Дальше говорится об опасностях ночи и дня и о заботе, которая окружает того, кто уповает на Господа."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Обещание, а не оберег",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-PSA-90-9-13.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Эти стихи процитировал дьявол, когда искушал Иисуса в пустыне, и предложил Ему броситься вниз с крыла храма. Иисус ответил другими словами Писания:"
+          },
+          {
+            "type": "passage",
+            "source": "ru-MAT-4-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Поэтому псалом — не заклинание и не оберег, который носят на поясе или в кармане. Верующие люди в Библии тоже болели, теряли близких и попадали в опасность, и Псалом 90 этого не отрицает. Последние стихи говорят, что Бог обещает в любом случае: Своё присутствие, ответ и спасение."
+          },
+          {
+            "type": "passage",
+            "source": "ru-PSA-90-14-16.json",
+            "expanded": false
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Как молиться Псалмом 90",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Медленно прочитайте первые два стиха и скажите своими словами то, что сказано во втором: «прибежище мое и защита моя». Если сегодня вам страшно, назовите Богу, чего вы боитесь, и перечитайте 15-й стих. Многие читают этот псалом перед сном, перед дорогой или у постели больного."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-gate",
+    "related_keys": [
+      "psalm23",
+      "anxiety",
+      "evening-prayer"
+    ],
+    "category": "Понимание псалма",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "ru",
+    "key": "lords-prayer",
+    "slug": "otche-nash-smysl-molitvy",
+    "title": "Что значит молитва «Отче наш»?",
+    "seo_title": "«Отче наш»: смысл молитвы, Матфея 6:9–13",
+    "description": "Прочитайте молитву «Отче наш» в Евангелии от Матфея 6:9–13 и узнайте, о чём каждое прошение: имя Божье, Царствие, хлеб насущный, прощение и избавление от лукавого.",
+    "lead": "Иисус дал ученикам короткую молитву, которую можно произносить каждый день. Она начинается с Бога, а потом просит о самом нужном: о хлебе, прощении и защите. Это молитва, которую повторяют, и образец для наших собственных слов.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Молитва, о которой попросили ученики",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-LUK-11-1.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "У Матфея эта молитва входит в Нагорную проповедь. Перед ней Иисус предупреждает о длинных молитвах напоказ (Мф. 6:5–8). Бог знает, в чём мы нуждаемся, поэтому молитве не нужно быть длинной, чтобы быть настоящей."
+          },
+          {
+            "type": "passage",
+            "source": "ru-MAT-6-9-13.json",
+            "expanded": true
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "О чём каждое прошение",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Слова «Отче наш» вводят нас в семью: мы молимся как дети и молимся вместе. Первые прошения — о Боге: чтобы святилось Его имя, пришло Его Царствие и исполнялась Его воля на земле."
+          },
+          {
+            "type": "paragraph",
+            "text": "Потом молитва переходит к повседневной жизни. Хлеб насущный — то, что нужно на сегодня. Прощение мы просим и сами даём в одной и той же фразе. Последнее прошение — не ввести нас в искушение и избавить от лукавого. Молитва заканчивается славословием: «Ибо Твое есть Царство и сила и слава во веки». В древнейших рукописях Евангелия от Матфея этих слов нет, но в церковной молитве они звучат с древности."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Как молиться «Отче наш» медленно",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Произносите молитву по одной фразе и после каждой добавляйте одно своё предложение. После слов о хлебе назовите, что вам нужно сегодня. После слов о прощении вспомните человека, которого вы стараетесь простить. Так знакомая молитва снова становится разговором с Богом."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-script",
+    "related_keys": [
+      "prayer-without-words",
+      "forgiveness",
+      "morning"
+    ],
+    "category": "Молитва",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "ru",
+    "key": "new-year",
+    "slug": "stikhi-biblii-na-novyy-god",
+    "title": "Какие стихи Библии прочитать в начале года?",
+    "seo_title": "Стихи Библии на Новый год, в контексте",
+    "description": "Стихи Библии на Новый год: Исаия 43:19, Плач Иеремии 3:21–23, Псалом 89:12 и Филиппийцам 3:13–14 в контексте и простой способ помолиться ими.",
+    "lead": "Новый год задаёт два вопроса: что оставить позади и на что надеяться. Эти отрывки отвечают с разных сторон: Бог творит новое, Его милосердие обновляется каждое утро, наши дни сочтены, а цель всё ещё впереди.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Бог делает новое",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-ISA-43-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Исаия говорил с изгнанниками, которые помнили, как Бог провёл Израиль через море. Теперь Бог обещает новое: дорогу в степи и реки в пустыне. Обещание не стирает прошлое, а открывает путь вперёд."
+          },
+          {
+            "type": "passage",
+            "source": "ru-LAM-3-21-23.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Плач Иеремии написан после падения Иерусалима. Посреди горя автор вспоминает, что милосердие Божье обновляется каждое утро. Новый год — большая версия того, что уже даёт каждое утро."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Счислять дни и стремиться вперёд",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "ru-PSA-89-12.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Псалом 89 — молитва Моисея о краткости жизни (в западных переводах это Псалом 90). Счислять дни — не значит бояться. Это значит отдавать время главному и просить у Бога мудрости."
+          },
+          {
+            "type": "passage",
+            "source": "ru-PHP-3-13-14.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Павел писал эти слова из заключения. Забыть заднее — не значит делать вид, что прошлого не было. Это значит не позволять старым неудачам и старым успехам удерживать нас от того, чтобы идти за Христом сегодня."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Простая практика на Новый год",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Напишите два коротких списка: что вы хотите оставить в прошлом году и в чём хотите вырасти. Прочитайте Псалом 89:12 и попросите у Бога мудрости на год. Потом выберите один из этих отрывков и перечитывайте его каждый понедельник января — заметьте, как по-разному он звучит от недели к неделе."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-timeline",
+    "related_keys": [
+      "morning",
+      "wisdom",
+      "christmas-luke-2"
+    ],
+    "category": "Новый год",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fil",
+    "key": "christmas-luke-2",
+    "slug": "kuwento-ng-pasko-lucas-2",
+    "title": "Ano ang sinasabi ng Lucas 2 tungkol sa pagsilang ni Jesus?",
+    "seo_title": "Kuwento ng Pasko sa Lucas 2: kahulugan",
+    "description": "Basahin ang kuwento ng Pasko sa Lucas 2: ang pagsilang sa Betlehem, ang sabsaban, ang mga anghel at ang mga pastol, at ang sinasabi nito tungkol sa Diyos.",
+    "lead": "Isinulat ni Lucas ang pagsilang ni Jesus sa ilang simpleng pangungusap: isang mahabang paglalakbay, isang punong bayan, isang sanggol sa sabsaban. Pagkatapos ay bumukas ang langit sa ibabaw ng isang parang, at ang unang nakarinig ng balita ay mga pastol na nagtatrabaho sa gabi.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Isinilang kung saan walang silid",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-LUK-2-6-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Naglakbay sina Jose at Maria mula sa Nazaret papunta sa Betlehem, ang lungsod ni David, dahil sa sensus na iniutos ni Cesar Augusto (Lucas 2:1–5). Hindi na idinetalye ni Lucas ang hirap ng paglalakbay. Sinabi lang niya na isinilang ang sanggol kung saan walang bakanteng silid, at inilagay siya sa sabsaban, ang kainan ng mga hayop."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Mabuting balita na unang ibinalita sa mga pastol",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-LUK-2-8-14.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Ang mga pastol ay mga ordinaryong tao na nagbabantay ng kawan sa gabi. Ang unang sinabi ng anghel ay “Huwag kayong matakot”. Ang balita ay para “sa lahat ng tao”, at ang palatandaan ay simple: isang sanggol sa sabsaban."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pinag-uugnay ng awit ng mga anghel ang dalawang bagay: kaluwalhatian sa Diyos sa kaitaasan at kapayapaan sa lupa. Sa Ebanghelyo ni Lucas, ang pagsilang ni Jesus ang simula ng kapayapaang ito sa pagitan ng Diyos at ng tao."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Pagbasa ng kuwento ng Pasko ngayong taon",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-LUK-2-15-16.json",
+            "expanded": false
+          },
+          {
+            "type": "passage",
+            "source": "fil-LUK-2-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Pumunta ang mga pastol para makita mismo. Iningatan ni Maria ang lahat sa kaniyang puso. Puwede mong gawin ang dalawa. Basahin nang malakas ang Lucas 2:1–20, halimbawa kasama ang pamilya sa Noche Buena, at huminto sa isang pangungusap na tumatak sa iyo. Pagkatapos, gaya ni Maria, dalhin ito sa buong linggo at balikan ito sa panalangin."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-plan-luke",
+    "related_keys": [
+      "first-gospel",
+      "gratitude",
+      "new-year"
+    ],
+    "category": "Pasko",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fil",
+    "key": "psalm-91-or-90",
+    "slug": "awit-91-kahulugan-at-paliwanag",
+    "title": "Ano ang ibig sabihin ng Awit 91?",
+    "seo_title": "Awit 91 paliwanag: kanlungan ng Kataas-taasan",
+    "description": "Awit 91 paliwanag sa Tagalog: ang kanlungan ng Kataas-taasan, ang pangako tungkol sa mga anghel at ang sagot ng Diyos sa dulo. Ano ang ipinapangako ng awit?",
+    "lead": "Ang Awit 91 ay awit ng pagtitiwala. Nagsisimula ito sa taong ginawang tahanan ang Diyos, at nagtatapos sa Diyos mismo na nagsasalita: “Makakasama niya ako sa kaguluhan.”",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Awit tungkol sa ating tinitirhan",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-PSA-91-1-2.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Nagsisimula ang awit sa mga larawan ng kanlungan: lilim, tanggulan, tahanan. Ang tao sa awit na ito ay hindi lang lumalapit sa Diyos kapag may problema; nananahan siya sa piling ng Diyos. Ang mga sumunod na talata ay tungkol sa panganib sa gabi at sa araw, at sa pag-iingat ng Diyos sa nagtitiwala sa kaniya."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Pangako, hindi anting-anting",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-PSA-91-9-13.json",
+            "expanded": true
+          },
+          {
+            "type": "paragraph",
+            "text": "Nang tuksuhin ng diyablo si Jesus sa ilang, sinipi niya ang mga talata 11 at 12 at inudyukan si Jesus na tumalon mula sa templo. Sumagot si Jesus gamit ang ibang bahagi ng Kasulatan:"
+          },
+          {
+            "type": "passage",
+            "source": "fil-MAT-4-7.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Kaya ang awit ay hindi pormula para piliting patunayan ng Diyos ang sarili niya. Ang mga tapat na tao sa Biblia ay nagkasakit din, nawalan, at napaharap sa panganib, at hindi iyon itinatanggi ng Awit 91. Ipinapakita ng mga huling talata ang ipinapangako ng Diyos sa lahat ng pagkakataon: ang kaniyang presensiya, ang kaniyang sagot at ang kaniyang pagliligtas."
+          },
+          {
+            "type": "passage",
+            "source": "fil-PSA-91-15-16.json",
+            "expanded": false
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Pananalangin gamit ang Awit 91",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Basahin nang dahan-dahan ang unang dalawang talata at gawing sariling panalangin ang talata 2: “Siya ang aking kanlungan at aking tanggulan.” Kung natatakot ka ngayong gabi, sabihin sa Diyos kung ano ang kinatatakutan mo, at basahin muli ang talata 15. Maraming tao ang nananalangin ng awit na ito bago matulog, bago maglakbay o sa tabi ng maysakit."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-gate",
+    "related_keys": [
+      "psalm23",
+      "anxiety",
+      "evening-prayer"
+    ],
+    "category": "Pag-unawa sa isang awit",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fil",
+    "key": "lords-prayer",
+    "slug": "ama-namin-kahulugan-at-paliwanag",
+    "title": "Ano ang ibig sabihin ng Ama Namin?",
+    "seo_title": "Ama Namin paliwanag: Mateo 6:9–13",
+    "description": "Ama Namin paliwanag sa Tagalog: basahin ang Mateo 6:9–13 at alamin ang hinihiling ng bawat linya, mula sa pangalan ng Diyos hanggang sa kapatawaran.",
+    "lead": "Nagbigay si Jesus sa kaniyang mga alagad ng isang maikling panalangin na masasabi araw-araw. Nagsisimula ito sa Diyos, at pagkatapos ay humihingi ng kailangan natin: pagkain, kapatawaran at pag-iingat. Ito ay panalanging inuulit at halimbawa rin para sa sarili nating mga salita.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Panalanging hiniling ng mga alagad",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-LUK-11-1.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Sa Mateo, bahagi ang panalanging ito ng Sermon sa Bundok, pagkatapos magbabala ni Jesus laban sa mahahaba at pakitang-taong panalangin (Mateo 6:5–8). Alam na ng Diyos ang kailangan natin, kaya hindi kailangang mahaba ang panalangin para maging totoo."
+          },
+          {
+            "type": "passage",
+            "source": "fil-MAT-6-9-13.json",
+            "expanded": true
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Ano ang hinihiling ng bawat linya",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sa “Ama naming nasa langit”, kasama tayo sa isang pamilya: nananalangin tayo bilang mga anak, at sama-sama. Ang mga unang kahilingan ay tungkol sa Diyos: na maging banal ang kaniyang pangalan, dumating ang kaniyang kaharian at mangyari ang kaniyang kalooban dito sa lupa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pagkatapos, bumababa ang panalangin sa araw-araw na buhay. Ang pang-araw-araw na pagkain ay ang kailangan natin para sa araw na ito. Ang kapatawaran ay hinihingi at ibinibigay sa iisang pangungusap. Ang huling kahilingan ay huwag tayong dalhin sa tukso at iligtas tayo mula sa masama."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Dahan-dahang pananalangin",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ipanalangin ang Ama Namin nang linya por linya, at pagkatapos ng bawat linya ay magdagdag ng sarili mong pangungusap. Pagkatapos ng linya tungkol sa pagkain, sabihin kung ano ang kailangan mo ngayon. Pagkatapos ng linya tungkol sa kapatawaran, alalahanin ang isang taong sinisikap mong patawarin. Sa ganitong paraan, nagiging tunay na pakikipag-usap muli ang panalanging kilala mo na."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-script",
+    "related_keys": [
+      "prayer-without-words",
+      "forgiveness",
+      "morning"
+    ],
+    "category": "Panalangin",
+    "date": "2026-12-21"
+  },
+  {
+    "lang": "fil",
+    "key": "new-year",
+    "slug": "mga-talata-para-sa-bagong-taon",
+    "title": "Anong mga talata sa Biblia ang babasahin sa Bagong Taon?",
+    "seo_title": "Mga talata sa Biblia para sa Bagong Taon",
+    "description": "Mga talata para sa Bagong Taon: Isaias 43:18–19, Panaghoy 3:22–23, Awit 90:12 at Filipos 3:13–14, binasa sa konteksto, at isang simpleng paraan ng pananalangin.",
+    "lead": "Dalawang tanong ang dala ng Bagong Taon: ano ang iiwan at ano ang aasahan. Sinasagot ito ng mga talatang ito mula sa iba’t ibang panig: gumagawa ang Diyos ng bago, muling nagaganap ang kaniyang kahabagan bawat umaga, bilang ang ating mga araw, at nasa unahan pa ang layunin.",
+    "sections": [
+      {
+        "id": "context",
+        "title": "Gumagawa ang Diyos ng bagong bagay",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-ISA-43-18-19.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Nagsalita si Isaias sa mga bihag na naaalala pa kung paano dinala ng Diyos ang Israel sa dagat. Ngayon, sinasabi ng Diyos na huwag lang mamuhay sa nakaraan: gagawa siya ng daanan sa disyerto. Hindi binubura ng pangako ang nangyari; nagbubukas ito ng daan pasulong."
+          },
+          {
+            "type": "passage",
+            "source": "fil-LAM-3-22-23.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Isinulat ang Panaghoy pagkatapos bumagsak ang Jerusalem. Sa gitna ng dalamhati, naalala ng sumulat na ang kahabagan ng Diyos ay muling nagaganap sa bawat umaga. Ang Bagong Taon ay mas malaking bersiyon ng ibinibigay na ng bawat umaga."
+          }
+        ]
+      },
+      {
+        "id": "meaning",
+        "title": "Pagbilang ng mga araw at pagpapatuloy",
+        "blocks": [
+          {
+            "type": "passage",
+            "source": "fil-PSA-90-12.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Ang Awit 90 ay panalangin ni Moises tungkol sa kaiklian ng buhay. Ang pagbilang ng ating mga araw ay hindi para takutin tayo. Tinutulungan tayo nitong gamitin ang oras sa mahalaga at humingi ng karunungan sa Diyos."
+          },
+          {
+            "type": "passage",
+            "source": "fil-PHP-3-13-14.json",
+            "expanded": false
+          },
+          {
+            "type": "paragraph",
+            "text": "Isinulat ito ni Pablo habang nakabilanggo. Ang paglimot sa nakaraan ay hindi pagkukunwaring walang nangyari. Ang ibig sabihin nito ay hindi hayaang pigilan tayo ng mga dating kabiguan, o mga dating tagumpay, sa pagsunod kay Cristo ngayon."
+          }
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Isang simpleng gawain para sa Bagong Taon",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Sumulat ng dalawang maikling listahan: ang gusto mong iwan sa nakaraang taon at ang gusto mong paglaguan. Basahin ang Awit 90:12 at humingi sa Diyos ng karunungan para sa bagong taon. Pagkatapos, pumili ng isa sa mga talatang ito para basahin tuwing Lunes ng Enero, at pansinin kung paano ito nagsasalita nang iba habang lumilipas ang mga linggo."
+          }
+        ]
+      }
+    ],
+    "plate": "plate-timeline",
+    "related_keys": [
+      "morning",
+      "wisdom",
+      "christmas-luke-2"
+    ],
+    "category": "Bagong Taon",
+    "date": "2026-12-21"
   }
 ]
